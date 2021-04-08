@@ -2,7 +2,7 @@ Welcome to the MAX31855K wiki!
 
 Not much here yet. Just some observations.
 
-1) Breakout boards with the MAX31855K that use a resistor and diode network to perform level conversion will not work with the HSPI option. The pull-down resistor on GPIO15 and the pull-up in the level converter create an undefined logic level. You will need to use another GPIO pin for ChipSelect.
+1) Breakout boards with the MAX31855K that use a resistor and diode network to perform level conversion will not work with the HSPI option. The pull-down resistor on GPIO15 and the pull-up in the level converter create an undefined logic level. You will need to use another GPIO pin for ChipSelect. The Sparkfun version does not have the level converter Network; however, it has a [10K pull-up on CS](https://cdn.sparkfun.com/datasheets/Sensors/Temp/SparkFun_Thermocouple_Breakout_v10.pdf). I would expect the same problem.
 
 2) When powering the breakout board with ~5V from a USB cell phone charger, I get occasional _Sort Circuit to Ground_ errors. It seems that some 5V chargers put out too low a voltage and the LDO regulator on the breakout board fails to keep up. Hand selecting a 5V charger resolved the problem. Also, note the gauge of the power wires in the USB cable may also contribute.
 
