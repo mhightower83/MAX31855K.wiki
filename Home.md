@@ -7,3 +7,5 @@ Not much here yet. Just some observations.
 2) When powering the breakout board with ~5V from a USB cell phone charger, I get occasional _Sort Circuit to Ground_ errors. It seems that some 5V chargers put out too low a voltage and the LDO regulator on the breakout board fails to keep up. Hand selecting a 5V charger resolved the problem. Also, note the gauge of the power wires in the USB cable may also contribute.
 
 3) Based on the datasheet for [Torex Semi's 4B2X](https://www.torexsemi.com/file/xc6205/XC6204-XC6205.pdf) it should handle the voltage dropping down to 3.360V and still put out 3.3V. Something just doesn't add up here. Maybe the part on the board is counterfeit. May need to use an oscilloscope to see what is really going on. For now use a good USB Changer, not the Feit wall outlet with USB charger.
+
+4) The MAX31855 datasheet is a bit confusing. It indicates Power-Supply current, Icc, to be 1.5mA MAX yet its absolute maximum power rating is 470.6mW that works out to be 142.4mA.:confused: That brings us above 200mV @100mA drop-out rating for the LDO regulator.
