@@ -12,7 +12,7 @@ Not much here yet. Just some observations.
 
 5) Noisy environment appears to be an issue with the MAX31855. Making milli/microvolt readings with unshielded/untwisted wire seems a bit problematic. I have large swings in readings. An 11-minute average seems to smooth things out. :frowning_face:
     * Initial research I need to review:
-      * [Thermocouple 101 Series](https://www.youtube.com/watch?v=Xp7ZNAc9Fis&list=PL36A224E609F3F7C9&t=0s) - This is nice, the class I never got in college.
+      * [Thermocouple 101 Series](https://www.youtube.com/watch?v=Xp7ZNAc9Fis&list=PL36A224E609F3F7C9&t=0s) - This is nice
         * [Thermocouple 101: Filtering a Thermocouple](https://www.youtube.com/watch?v=8KhqIbwcOhg)
           * [TI Application Report SLOA123–January 2007](https://www.ti.com/lit/an/sloa123/sloa123.pdf?ts=1617994472958&ref_url=https%253A%252F%252Fwww.google.com%252F) - schematic shows similar thinking
         * [Thermocouple 101: Compensating for Nonlinearity](https://www.youtube.com/watch?v=buR_mP_cSbo)
