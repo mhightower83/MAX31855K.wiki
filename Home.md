@@ -1,6 +1,6 @@
 Welcome to the MAX31855K wiki!
 
-Not much here yet. Just some observations.
+Not much here yet. Just some observations. Effectively, these are log entries of what I find day after day.
 
 1) Breakout boards with the MAX31855K that use a resistor and diode network to perform level conversion will not work with the HSPI option. The pull-down resistor on GPIO15 and the pull-up in the level converter create an undefined logic level. You will need to use another GPIO pin for ChipSelect. The Sparkfun version does not have the level converter Network; however, it has a [10K pull-up on CS](https://cdn.sparkfun.com/datasheets/Sensors/Temp/SparkFun_Thermocouple_Breakout_v10.pdf). I would expect the same problem.
 
@@ -19,3 +19,5 @@ Not much here yet. Just some observations.
       * [Tips: Making Good Thermocouple Measurements in Noisy Environments](https://testunlimited.com/pdf/an/5989-7722EN.pdf) doesn't go very deep
       * [K Type Thermocouple Connector with Noise reduction Filter board](https://lookingforsolutions.com/blogs/news/k-type-thermocouple-connector-with-noise-reduction-filter-board) - Uhh, J336 is a 33uF/6.4V Tantalum CAP. And they have two on the board.
       * [Thermocouple Noise Filtering](http://www.mosaic-industries.com/embedded-systems/microcontroller-projects/temperature-measurement/thermocouple/thermocouple-noise-filter) - wow they used 10uF caps
+
+6) It looks like the breakout boards from China bought through that popular Russian Web store are not that good on the build side. Some of the parts are wrong values. All caps appear to be 0.5uF. The inductors read 0.5 Ohm, using the MAX reference design as a source those should have been 470 Ohm and the CAP in that circuit should 0.01uF not 0.5uF. 
