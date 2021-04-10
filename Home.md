@@ -12,7 +12,7 @@ Not much here yet. Just some observations. Effectively, these are log entries of
 
 3) Based on the datasheet for [Torex Semiconductor's 4B2X](https://www.torexsemi.com/file/xc6205/XC6204-XC6205.pdf) it should handle the voltage dropping down to 3.360V and still put out 3.3V. Something just doesn't add up here. Maybe the part on the board is counterfeit. May need to use an oscilloscope to see what is really going on. For now use a good USB Changer, not the Feit wall outlet with USB charger.
 
-4) The MAX31855 datasheet is a bit confusing. It indicates Power-Supply current, Icc, to be 1.5mA MAX yet its absolute maximum power rating is 470.6mW that works out to be 142.4mA.:confused: That brings us above 200mV @100mA drop-out rating for the LDO regulator.
+4) The MAX31855 datasheet is a bit confusing. It indicates Power-Supply current, Icc, to be 1.5mA MAX yet its absolute maximum power rating is 470.6mW that works out to be 142.4mA. No other Total power draw specified that I can find. The back of my breakout board says 3.3V @ 100mA. I think I'll go with that. :confused: That brings us above 200mV @100mA drop-out rating for the LDO regulator. 
 
 5) Noisy environment appears to be an issue with the MAX31855. Making microvolt readings with unshielded/untwisted wire seems a bit problematic. I have large swings in readings. An 11-minute average seems to smooth things out. :frowning_face:
     * Initial research I need to review:
