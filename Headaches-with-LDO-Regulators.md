@@ -21,3 +21,10 @@ A distant cousin, the TI LP298XS has a similar pinout and also supports using lo
     * CE is active low. (Semi-Custom)
 * A Vout tolerance of 1% and 2% are available; however, for the SOT-25 these details are lost. I think it is safe to assume they use the one that was cheaper.
 * Under [PRODUCT CLASSIFICATION - Ordering Information](https://www.torexsemi.com/file/xc6205/XC6204-XC6205.pdf#page=3), a lot of information is encoded in the full part number used to order. The formating of this part number is needed to find the correct relevant graphs for the part we have.
+* According to datasheet section [_TYPICAL APPLICATION CIRCUIT_](https://www.torexsemi.com/file/xc6205/XC6204-XC6205.pdf#page=17), we should be good with a value of 0.1uF for CIN and 1.0uF for CL. However, the graph for CL in _OPERATIONAL EXPLANATION_ shows that CIN was 1.0uF. There are also test circuits that were used for various parameter measurements that used 1.0uF for CIN. I am thinking that - **if they needed 1.0uF to get the values they wanted for publishing, then maybe I should be using the same 1.0uF value for CIN in a design that does not behave properly.**
+* IMO, CIN should be 2.35uF. This allows for a -15% tolerance on value at 25 degrees C and then a loss due to a thermal coefficient of 50%.
+## TODOs
+* Need to expand on the need for doubling some classes of ceramic CAPs in order to get the required minimum over the operating temperature range. Also, need to consider CAP value tolerances.
+* Does not apply for the breakout board; however, there is a longer discussion to be made about the current limit and current ratings of this part over the operating range of the ESP8266.
+
+
