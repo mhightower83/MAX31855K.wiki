@@ -25,7 +25,7 @@ A distant cousin, the TI LP298XS has a similar pinout and also supports using lo
 * IMO, CIN and CL should be at least 2.35uF. This allows for a -15% tolerance on value at 25 degrees C and then a loss due to a thermal coefficient of 50%.
 ## TODOs
 * Need to expand on the need for doubling some classes of ceramic CAPs in order to get the required minimum over the operating temperature range. Also, need to consider CAP value tolerances.
-* Does not apply for the breakout board; however, there is a longer discussion to be made about the current limit and current ratings of this part over the operating range of the ESP8266.
+* There is a longer discussion to be made about the current limit and current ratings of this part over the operating range of the ESP8266; however, this is not a concern for my breakout board.
 * Voltage spikes for high transient load changes are greatly improved with additional capacitance for [CL](https://www.torexsemi.com/file/xc6205/XC6204-XC6205.pdf#page=30).
 
 
