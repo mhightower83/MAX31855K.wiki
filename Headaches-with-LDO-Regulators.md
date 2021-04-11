@@ -20,4 +20,4 @@ A distant cousin, the TI LP298XS has a similar pinout and also supports using lo
     * CE is active high. (standard)
     * CE is active low. (Semi-Custom)
 * A Vout tolerance of 1% and 2% are available; however, for the SOT-25 these details are lost. I think it is safe to assume they use the one that was cheaper.
-* A lot of information is encoded in the full part number used to order. The formating of this part number is needed to find the correct relevant graphs for the part we have.
+* Under [PRODUCT CLASSIFICATION - Ordering Information](https://www.torexsemi.com/file/xc6205/XC6204-XC6205.pdf#page=3), a lot of information is encoded in the full part number used to order. The formating of this part number is needed to find the correct relevant graphs for the part we have.
