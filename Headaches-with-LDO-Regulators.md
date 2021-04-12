@@ -27,10 +27,11 @@ A distant cousin, the TI LP298XS has a similar pinout and also supports using lo
 * IMO, CIN and CL should be at least 1.3uF. For an X7R ceramic, this allows for a part tolerance of 10% and a Capacitance change of 15% over the range -55 to +125 degrees C. Otherwise for a generic unknown ceramic, 2.5uF. This assumes a tolerance of 20% and a Capacitance change of 50% over the range -55 to +125 degrees C. For those of us that grew up with the LM78XX line of voltage regulating ICs, these are very small values to be using. However, 1uF is the minimum value recommended for the XC6204/XC6205 CL
 ## Breakout Board Change Summary
 1) The two ~0.47uF ceramic CAPs are almost okay. The net value falls just under 1uF. This may be due to part tolerances. To guarantee stability, add an additional CAP to make the net value, a temperature stable value over 1.0uF.
-2) The breakout board is missing a CAP for CIN. Add a CIN to the backside of the header.
+2) The breakout board is missing a CAP for CIN. Add a CIN to the backside of the board where the header is connected.
 3) The MAX31855 is missing a 0.1uF bypass CAP. This value would have a different resonant frequency than the ~0.47uF CAP. I don't know if it matters. No harm in paring one on to the existing CAP near the chip.
 ## TODOs
 * Need to expand on the need for doubling some classes of ceramic CAPs in order to get the required minimum over the operating temperature range. Also, need to consider CAP value tolerances.
+* From various _Application Information_ descriptions, it is clear that for an ESP8266 which can idle at ~85mA or less and spike upward to 300mA, more capacitance is needed for CL. 1.0uF is grossly inadequate. Or is it, there is already additional capacitance on the ESP8266 Modules, and a CAP specified to be next to it. To address transients it is usually best for CAPs to be placed next to the transient load. Maybe the >=1.0uF capacitor to stabilize the LDO is enough/correct. CL-total already measures at 20 to 30uF.
 * There is a longer discussion to be made about the current limit and current ratings of this part over the operating range of the ESP8266; however, this is not a concern for my breakout board.
 * Voltage spikes for high transient load changes are greatly improved with additional capacitance for [CL](https://www.torexsemi.com/file/xc6205/XC6204-XC6205.pdf#page=30).
 
