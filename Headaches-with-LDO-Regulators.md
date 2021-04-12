@@ -1,8 +1,10 @@
 ## Torex Semiconductor's XC6204/XC6205 series
 * Datasheet for [Torex Semiconductor's XC6204/XC6205, Mark 4B2X](https://www.torexsemi.com/file/xc6205/XC6204-XC6205.pdf) - LDO regulator, CMOS based. 
-* This part shows up on a lot of ESP8266 development boards and breakout boards. Specifically, the MAX31855K that I am using. While it looks like an unbranded version of the Adafruit board, it has several component selection differences. The Adafruit schematic shows a TI LP298XS for the LDO regulator, along with 10uF CAPs. My unbranded board uses the Torex Semiconductor's XC6204 with 0.5uF CAPs. I leave more details of this discussion for later.
-* I find their datasheet is long and hard to follow. When trying to find the details you need for a part variation, it is very tedious.
+* This part shows up on a lot of ESP8266 development boards and breakout boards. For the MAX31855K breakout board that I am using, it looks like an unbranded version of the Adafruit board; however, it is clearly built to a different bill of materials; it has several component selection differences. The Adafruit schematic shows a TI LP298XS for the LDO regulator, along with 10uF CAPs. My unbranded board uses the Torex Semiconductor's XC6204 with 0.5uF CAPs. The Adafuit board photo clearly shows different size CAPs on the board and the SMD mark on the LDO does not match up with the TI datasheet. So the schematic may not be up to date. I leave more details of this discussion for later.
+* I find Torex's datasheet to be, long and hard to follow. When trying to find the details you need for a part variation, it is very tedious.
 * AT least for all the variations in parameters that are listed, there are only one "Absolute Maximum Ratings" shown for all variations.
+
+TI also has a CMOS-based regulator TLV701 with a different pinout. [See Application Information](https://www.ti.com/lit/ds/symlink/tlv701.pdf?ts=1618240076937&ref_url=https%253A%252F%252Fwww.google.com%252F#page=7) for additional guidance that I think can be applied to the XC6204 as well.
 
 A distant cousin, the TI LP298XS has a similar pinout and also supports using low LSR ceramic capacitors.
 * Datasheet for [TI's LP298XS](https://www.ti.com/lit/ds/symlink/lp2983.pdf?ts=1617844601186&ref_url=https%253A%252F%252Fwww.google.com%252F) bipolar based.
