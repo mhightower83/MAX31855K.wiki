@@ -6,7 +6,7 @@
 
 A distant cousin, the TI LP298XS has a similar pinout and also supports using low LSR ceramic capacitors.
 * Datasheet for [TI's LP298XS](https://www.ti.com/lit/ds/symlink/lp2983.pdf?ts=1617844601186&ref_url=https%253A%252F%252Fwww.google.com%252F) bipolar based.
-* TI has always had good application note information. In this datasheet, they have important details on selecting ceramic capacitors and how their value can be seriously affected by temperature. [8.2.2.2 Capacitor Characteristics](https://www.ti.com/lit/ds/symlink/lp2983.pdf?ts=1617844601186&ref_url=https%253A%252F%252Fwww.google.com%252F#page=15)
+* TI has always had good application note information. In this datasheet, they have important details on selecting ceramic capacitors and for values >= 2.2uF their value can be seriously affected by temperature. [8.2.2.2 Capacitor Characteristics](https://www.ti.com/lit/ds/symlink/lp2983.pdf?ts=1617844601186&ref_url=https%253A%252F%252Fwww.google.com%252F#page=15)
 
 ## Torex's Datasheet TMI Breakdown
 * XC6204 vs XC6205, they support different ranges of output voltages.
@@ -23,6 +23,10 @@ A distant cousin, the TI LP298XS has a similar pinout and also supports using lo
 * Under [PRODUCT CLASSIFICATION - Ordering Information](https://www.torexsemi.com/file/xc6205/XC6204-XC6205.pdf#page=3), a lot of information is encoded in the full part number used to order. The formating of this part number is needed to find the correct relevant graphs for the part we have.
 * According to datasheet section [_TYPICAL APPLICATION CIRCUIT_](https://www.torexsemi.com/file/xc6205/XC6204-XC6205.pdf#page=17), we should be good with a value of 0.1uF for CIN and 1.0uF for CL. However, the graph for CL in _OPERATIONAL EXPLANATION_ list CIN as 1.0uF. There are also test circuits that were used for various parameter measurements that used 1.0uF for CIN. I am thinking that - **if they needed 1.0uF to get the values they wanted for publishing, then maybe I should be using the same 1.0uF value for CIN in a design that does not behave properly.**
 * IMO, CIN and CL should be at least 1.3uF. For an X7R ceramic, this allows for a part tolerance of 10% and a Capacitance change of 15% over the range -55 to +125 degrees C. Otherwise for a generic unknown ceramic, 2.5uF. This assumes a tolerance of 20% and a Capacitance change of 50% over the range -55 to +125 degrees C. For those of us that grew up with the LM78XX line of voltage regulating ICs, these are very small values to be using. However, 1uF is the minimum value recommended for the XC6204/XC6205 CL
+## Breakout Board Change Summary
+1) The two 0.5uF ceramic CAPs are almost okay. The net value falls just under 1uF due to part tolerances. To guarantee stability, add an additional CAP to keep the net value over 1.0uF.
+2) The breakout board is missing a CAP for CIN. Add a CIN to the backside of the header.
+3) The MAX31855 is missing a 0.1uF bypass CAP. This value would have a different resonant frequency than the 0.5uF. I don't know if it matters. No harm in paring one on to the existing CAP near the chip.
 ## TODOs
 * Need to expand on the need for doubling some classes of ceramic CAPs in order to get the required minimum over the operating temperature range. Also, need to consider CAP value tolerances.
 * There is a longer discussion to be made about the current limit and current ratings of this part over the operating range of the ESP8266; however, this is not a concern for my breakout board.
