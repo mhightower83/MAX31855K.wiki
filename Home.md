@@ -32,7 +32,7 @@ Not really a Wiki, yet just some notes that have evolved into a journal of obser
 
 8) I think the copper tape helped; however, it did not resolve the problem. Additionally, the 5.2 Volt USB Adapter appears to give better results for the Internal temperature measurements. MAX/MIN readings stay around +/- 0.0625 degrees. With the 5 Volt USB adapter greater swings. This should not be. With a low current draw, the LDO regulator has plenty of room to handle voltage drops. Something is not right. The next step, start looking at the power path with the oscilloscope.
 
-9) Stepping back for a moment for perspective. Most designs I have seen for precision instrumentation where digital and analog circuitry is involved use split power supplies for the Analog and Digital domain. If a part has both, they will supply separate pins for Analog and Digital Vcc and Vdd(ground). Care is taken to group and isolate the pins for each domain. For economy designs, these too often get combined as they are with the MAX31855. (Even the ESP8266 has separate pins for RF and Digital.)<br/><br/>
+9) Stepping back for a moment for perspective. Most designs I have seen for precision instrumentation where digital and analog circuitry is involved use split power supplies and ground planes for the Analog and Digital domain. If a part has both, they will supply separate pins for Analog and Digital Vcc and Vdd(ground). Care is taken to group and isolate the pins for each domain. For economy designs, these too often get combined as they are with the MAX31855. (Even the ESP8266 has separate pins for RF and Digital.)<br/><br/>
 Considerations:
     * Resistors in the digital path to reduce noise. 
     * Dedicated power and ground planes. 
