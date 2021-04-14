@@ -41,4 +41,4 @@ Considerations:
     * Maxim has a newer part for Thermocouples [MAX31856 Datasheet](https://datasheets.maximintegrated.com/en/ds/MAX31856.pdf#page=27)/[Reference Design](https://datasheets.maximintegrated.com/en/ds/MAX31856EVSYS.pdf#page=7) which incorporates improvements for noise. Most of my points are incorporated there. I see a lot of the stuff discussed in AnalogDevices' [YouTube: Thermocouple 101 Series](https://www.youtube.com/watch?v=Xp7ZNAc9Fis&list=PL36A224E609F3F7C9&t=0s) are incorporated.
     * So I am lowering my expectations of the MAX31855; however, I still think there is room for improvement.
     * Limit data read frequency to three times the conversion rate (tconv). Assume the next sample, which was being converted during the time the SPI bus was active, is contaminated with digital noise. Wait for the next one after it, at least.
-    * Modem sleep during sample period
+    * Maybe Modem sleep during the sample period. Having to go dark to read samples would be a really ugly fix.
