@@ -16,16 +16,15 @@ A distant cousin, the TI LP298XS has a similar pinout and also supports using lo
   * XC6204 - 1.8V to 6.0V, with ripple rejection of 70dB@10kHz. Since we use 3.3V I will focus on this one.
   * XC6205 - 0.9V to 1.75V, with ripple rejection of 60dB@10kHz
 * All variants feature a enable pin, [CE](https://www.torexsemi.com/file/xc6205/XC6204-XC6205.pdf#page=2), for power down.
-  * Due to the limited space on a SOT-25 part, this detail is lost. But, not too important for my issue. The CE pin is set to always enable.
   * One part option has an internal pull-up resistor(~300K) and CE is active low. (Semi-Custom)
   * One part option has an internal pull-down resistor(~300K) and CE is active high. (Semi-Custom)
   * Parts without an internal CE bias resistor.
     * CE is active high. (standard)
     * CE is active low. (Semi-Custom)
-* A Vout tolerance of 1% and 2% are available; however, for the SOT-25 package, the part marking scheme used does not preseve this detail. I think it is safe to assume they use the one that was cheaper.
+* A Vout tolerance of 1% and 2% are available; however, for the SOT-25 package, the part marking scheme used does not preserve this detail. I think it is safe to assume they use the one that was cheaper.
 * For the SOT-25 package, there are only 4 characters to encode the part functionality. 
    * The first character is either 4 [(XC6204)](https://www.torexsemi.com/file/xc6205/XC6204-XC6205.pdf#page=44) or 5 [(XC6205)](https://www.torexsemi.com/file/xc6205/XC6204-XC6205.pdf#page=46)
-   * The second character encodes the voltage range and incrementation (100mV or 50mV) and the current rating. Look very closely at the second letter on the part and the table for the presence or absence of underscore. Those with an underscore are 300mA parts those without are 150mA parts. For example, A mark 4A2D is a 150mA part and 4<u>A</u>2D 300mA part. It is easy to miss the A vs <u>A</u> in the datasheet's table.
+   * The second character encodes the voltage range, incrementation (100mV or 50mV), CE option, and the current rating. Look very closely at the second letter on the part and the table for the presence or absence of underscore. Those with an underscore are 300mA parts those without are 150mA parts. For example, A mark 4A2D is a 150mA part and 4<u>A</u>2D 300mA part. It is easy to miss the A vs <u>A</u> in the datasheet's table.
    * The third character used with the second character allows you to find the output voltage in the table.
    * The fourth, last, character is the production lot number. Most of us can ignore it.
 * Under [PRODUCT CLASSIFICATION - Ordering Information](https://www.torexsemi.com/file/xc6205/XC6204-XC6205.pdf#page=3), a lot of information is encoded in the full part number used to order. The formating of this part number is needed to find the correct relevant graphs for the part we have.
