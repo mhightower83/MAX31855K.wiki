@@ -35,12 +35,14 @@ Not really a Wiki, yet just some notes that have evolved into a journal of obser
 9) Stepping back for a moment for perspective. Most designs I have seen for precision instrumentation where digital and analog circuitry is involved use split power supplies and ground planes for the Analog and Digital domain. If a part has both, they will supply separate pins for Analog and Digital Vcc and Vdd(ground). Care is taken to group and isolate the pins for each domain. For economy designs, these too often get combined as they are with the MAX31855. (Even the ESP8266 has separate pins for RF and Digital.)<br/><br/>
 Considerations:
     * Resistors in the digital path to reduce noise. 
-      * 150 Ohms are present in the Maxim reference design! I can add these to the module socket side.
+      * 150 Ohms are present in the Maxim reference design! 
+      * I can add these to the module socket side.
     * Dedicated power and ground planes. 
-      * Already baked, cannot add. Maybe add ferrites to the Power and Ground paths on the module socket side.
-    * The ESP8266 is a very noisy device. And, the WeMos module is weak on the use of 10uF CAPs on the Vcc rails. In fact, they ignored taking advantage of the chip's split Digital and RF power pins.
+      * Already baked, cannot add. 
+      * Maybe add ferrites to the Power and Ground paths on the module socket side.
     * Strategic board layout to keep Digital away from Analog. 
       * Already baked, cannot add. 
+      * The ESP8266 is a very noisy device. And, the WeMos module is weak on the use of 10uF CAPs on the Vcc rails. In fact, they ignored taking advantage of the chip's split Digital and RF power pins. Try adding an additional 10uF CAP to the WeMos's 3.3V pin.
     * Strong filtering of the Analog signal
       * The unbranded board's shunt CAP was already increased to 0.5uF from the 0.01uF in the reference design.
       * Improve the noise issue when using a jumper wire first, before trying to add more. 
