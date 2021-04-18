@@ -1,4 +1,4 @@
-From [Router post at EEBlog](https://www.eevblog.com/forum/projects/proper-pcb-placement-of-regulatorpower-supply-and-digital-and-analog-circuitry/msg460501/#msg460501)
+From [Rerouter's post at EEBlog](https://www.eevblog.com/forum/projects/proper-pcb-placement-of-regulatorpower-supply-and-digital-and-analog-circuitry/msg460501/#msg460501)
 
 For low-speed analog circuits, I try and break away the ground and power rails right at the regulation point (the feedback point in your local regulation) as that means feedback action will reduce any of low-frequency noise most effectively for that point,
 
