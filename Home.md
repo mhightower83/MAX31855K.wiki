@@ -10,9 +10,9 @@ Not really a Wiki, yet just some notes that have evolved into a journal of obser
     * Torex Semiconductor XC6204, Marked 4B2X, [Datasheet](https://www.torexsemi.com/file/xc6205/XC6204-XC6205.pdf)
     * TI's LP298XS, [Datasheet](https://www.ti.com/lit/ds/symlink/lp2983.pdf?ts=1617844601186&ref_url=https%253A%252F%252Fwww.google.com%252F)
 
-2) When powering the breakout board with ~5V from a USB cell phone charger, I get the occasional _Sort Circuit to Ground_ error. It seems that some 5V chargers put out too low a voltage and the LDO regulator on the breakout board fails to keep up. Hand selecting a 5V charger resolved the problem. Also, note the gauge of the power wires in the USB cable may also contribute.
+2) ~When powering the breakout board with 5V from a USB cell phone charger, I get the occasional _Sort Circuit to Ground_ error. It seems that some 5V chargers put out too low a voltage and the LDO regulator on the breakout board fails to keep up. Hand selecting a 5V charger resolved the problem. Also, note the gauge of the power wires in the USB cable may also contribute.~
 
-3) Based on the datasheet for [Torex Semiconductor's 4B2X](https://www.torexsemi.com/file/xc6205/XC6204-XC6205.pdf) it should handle the voltage dropping down to 3.360V and still put out 3.3V. Something just doesn't add up here. Maybe the part on the board is counterfeit. May need to use an oscilloscope to see what is really going on. For now use a good USB Changer, not the Feit wall outlet with USB charger.
+3) ~Based on the datasheet for [Torex Semiconductor's 4B2X](https://www.torexsemi.com/file/xc6205/XC6204-XC6205.pdf) it should handle the voltage dropping down to 3.360V and still put out 3.3V. Something just doesn't add up here. Maybe the part on the board is counterfeit. May need to use an oscilloscope to see what is really going on. For now use a good USB Changer, not the Feit wall outlet with USB charger.~
 <br/><br/>
 Resolved 2 & 3: This problem above was compounded by a bad intermittent Dupont jumper that I used for power. After reseating the jumper, the problem went away. 
 
