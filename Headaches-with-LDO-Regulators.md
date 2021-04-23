@@ -6,7 +6,7 @@
 
 TI also has a CMOS-based regulator TLV701 with a different pinout. [See Application Information](https://www.ti.com/lit/ds/symlink/tlv701.pdf?ts=1618240076937&ref_url=https%253A%252F%252Fwww.google.com%252F#page=7) for additional guidance that I think can be applied to the XC6204 as well.
 
-A distant cousin, the TI LP298XS has a similar pinout and also supports using low LSR ceramic capacitors.
+A distant cousin, the TI LP298XS has a similar pinout and also supports using low ESR ceramic capacitors.
 * Datasheet for [TI's LP298XS](https://www.ti.com/lit/ds/symlink/lp2983.pdf?ts=1617844601186&ref_url=https%253A%252F%252Fwww.google.com%252F) bipolar based.
 * TI has always had good application note information. In this datasheet, they have important details on selecting ceramic capacitors and for values >= 2.2uF their value can be seriously affected by temperature. [8.2.2.2 Capacitor Characteristics](https://www.ti.com/lit/ds/symlink/lp2983.pdf?ts=1617844601186&ref_url=https%253A%252F%252Fwww.google.com%252F#page=15)
 * Also supporting the idea of using type X7R ceramic CAPs, the _Component List_ (Bill of materials) for the MAX31855PMB1 Peripheral Module (AKA Breakout board) also specifies them. I have since found some older WeMos Mini schematics that show the 1uF as an [X7R](https://escapequotes.net/wp-content/uploads/2017/06/esp8266-wemos-d1-mini-pro-schematics.png) though the LDO is different.
