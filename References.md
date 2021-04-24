@@ -3,5 +3,5 @@
 
 
 ## Technical
-* [SPI Interface](https://www.analog.com/media/en/technical-documentation/application-notes/AN-1248.pdf) by Miguel Usach of Analog Devices
+* [SPI Interface](https://www.analog.com/media/en/technical-documentation/application-notes/AN-1248.pdf) by Miguel Usach of Analog Devices, Application Note AN-1248.
 * [SPI Tutorial for Arduino and ESP8266](https://diyi0t.com/spi-tutorial-for-arduino-and-esp8266/)
