@@ -48,7 +48,7 @@ I also think it is instructive to note, all the ESP8266 based IoT devices I have
 1) The two ~0.5uF ceramic CAPs are almost okay. The net value falls just under 1uF. This may be due to part tolerances. To guarantee stability, add an additional CAP to make the net value, a temperature stable value over 1.0uF.
 2) The breakout board is missing a CAP for CIN. Add a CIN to the backside of the board where the header is connected.
 3) The MAX31855 is missing a 0.1uF bypass CAP. This value would have a different resonant frequency than the ~0.5uF CAP. I don't know if it matters. No harm in paring one on to the existing CAP near the chip.
-## TODOs
+## TODO Thoughts to be integrated into the above discussion
 * Need to expand on the need for doubling some classes of ceramic CAPs in order to get the required minimum over the operating temperature range. Also, need to consider CAP value tolerances.
 * From various _Application Information_ descriptions, it is clear that for an ESP8266 which can idle at ~85mA or less and spike upward to 300mA, more capacitance is needed for CL. 1.0uF is grossly inadequate. Or is it, there is already additional capacitance on the ESP8266 Modules, and a CAP specified to be next to it. To address transients it is usually best for CAPs to be placed next to the transient load. Maybe the >=1.0uF capacitor to stabilize the LDO is enough/correct. CL-total already measures at 20 to 30uF. 
   * TODO: For later consideration, 
