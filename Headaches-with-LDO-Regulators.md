@@ -45,7 +45,7 @@ For additional information and reference:
 * As for the ESP8266 Development Boards that use this 150mA (sometimes 300mA) regulator, in the [Espressif's Hardware Design Guideline, section 1.4.1.2.](https://www.espressif.com/sites/default/files/documentation/esp8266_hardware_design_guidelines_en.pdf#page=11) the notes specify **"When using a single power supply, the recommended output current is 500 mA."**
 I also think it is instructive to note, all the ESP8266 based IoT devices I have taken apart have a [LM1117 3.3V regulator](https://www.ti.com/lit/ds/symlink/lm1117.pdf?ts=1619240269153&ref_url=https%253A%252F%252Fwww.google.com%252F) or equal, which is rated for an _operational_ 800mA!
 * This may be why, some people find, a problem is fixed by reducing the transmit power level and/or adding extra CAPs beyond what should be required. Which could lower the peak current demands within the LDO's capabilities. Even so, I would expect a notable sag in Vcc out from the LDO. A different concern, if too much capacitance is added to the power rail, power-on reset timing requirements will not be met for a reliable reset. 
-* Considering the above, I also find it **alarming** to see projects use the 3.3V output of an ESP8266 Development Board that uses this regulator.
+* Considering the above, I also find it **alarming** to see projects power additional devices off the 3.3V output of an ESP8266 Development Board that uses this regulator.
 
 ## Unbranded MAX31855K Breakout Board Change Summary
 1) The two ~0.5uF ceramic CAPs are almost okay. The net value falls just under 1uF. This may be due to part tolerances. To guarantee stability, add an additional CAP to make the net value, a temperature stable value over 1.0uF.
