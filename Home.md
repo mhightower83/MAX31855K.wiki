@@ -36,9 +36,10 @@ Resolved 2 & 3: This problem above was compounded by a bad intermittent Dupont j
 
 9) Stepping back for a moment for perspective. Most designs I have seen for precision instrumentation where digital and analog circuitry is involved use split power supplies and ground planes for the Analog and Digital domain. If a part has both, they will supply separate pins for Analog and Digital Vcc and Vdd(ground). Care is taken to group and isolate the pins for each domain. For economy designs, these too often get combined as they are with the MAX31855. (Even the ESP8266 has separate pins for RF and Digital.)<br/><br/>
 Considerations:
-    * Resistors in the digital path to reduce noise. 
+    * Resistors in the digital path to reduce noise - ringing
       * 150 Ohms are present in the Maxim reference design! 
-      * I can add these to the module socket side.
+      * Add these to the module socket side to CS, SO, SCK.
+      * Ringing and cross-talk ringing is greatly reduced.
     * Dedicated power and ground planes. 
       * Already baked, cannot add. 
       * Maybe add ferrites to the Power and Ground paths on the module socket side.
