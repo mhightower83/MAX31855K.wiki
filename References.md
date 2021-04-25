@@ -2,6 +2,7 @@
 * [Torex Semiconductor XC6204/XC6205, Mark 4B2X](https://www.torexsemi.com/file/xc6205/XC6204-XC6205.pdf) - LDO regulator, CMOS based. 
 * [Richtek RT9013](https://www.richtek.com/assets/product_file/RT9013/DS9013-10.pdf), ([backup link](http://web.archive.org/web/20201111225954/https://www.richtek.com/assets/product_file/RT9013/DS9013-10.pdf)) 500mA, Low Dropout, Low Noise Ultra-Fast Without Bypass Capacitor CMOS LDO Regulator
 * [AP2112](https://www.diodes.com/assets/Datasheets/AP2112.pdf) CMOS LDO Regulator, delivers a guaranteed 600mA 
+* [ME6211] LDO Regulator - Datasheet claims it is a maximum of 500mA typical; however, it only gives data for operation up to 200mA. So far the manufacturer's site does not allow access.
 
 ## Technical
 * [SPI Interface](https://www.analog.com/media/en/technical-documentation/application-notes/AN-1248.pdf) by Miguel Usach of Analog Devices, Application Note AN-1248.
