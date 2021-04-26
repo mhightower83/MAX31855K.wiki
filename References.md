@@ -11,3 +11,5 @@
 * [SPI Termination and Bifurcation](https://practicalee.com/spi/#:~:text=The%20Serial%20Peripheral%20Interface%20(SPI,high%2Dspeed%20transmission%20line%20operation.))
 * [SPI Short Distance Board to Board Communication - StackExchange](https://electronics.stackexchange.com/questions/33125/short-distance-board-to-board-communication)
 * [SPI Bus Termination Considerations - StackExchange](https://electronics.stackexchange.com/questions/33372/spi-bus-termination-considerations)
+* [Rise Time vs. Frequency: What's the Relationship?](https://design.iconnect007.media/index.php/article/59799/rise-time-vs-frequency-whats-the-relationship/59802/?skin=design)
+* [A History of Signal Integrity: One Man's Perspective](http://design.iconnect007.media/index.php/article/56215/a-history-of-signal-integrity-one-mans-perspective/56218/?skin=design)
