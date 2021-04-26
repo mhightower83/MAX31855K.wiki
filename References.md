@@ -8,4 +8,5 @@
 * [SPI Interface](https://www.analog.com/media/en/technical-documentation/application-notes/AN-1248.pdf) by Miguel Usach of Analog Devices, Application Note AN-1248.
 * [SPI Tutorial - www.corelis.com](https://www.corelis.com/education/tutorials/spi-tutorial/)
 * [SPI Termination and Bifurcation](https://practicalee.com/spi/#:~:text=The%20Serial%20Peripheral%20Interface%20(SPI,high%2Dspeed%20transmission%20line%20operation.))
+* [SPI Bus Termination Considerations - StackExchange](https://electronics.stackexchange.com/questions/33372/spi-bus-termination-considerations)
 * [SPI Tutorial for Arduino and ESP8266](https://diyi0t.com/spi-tutorial-for-arduino-and-esp8266/)
