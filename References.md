@@ -4,7 +4,7 @@
 * [Diodes International AP2112](https://www.diodes.com/assets/Datasheets/AP2112.pdf) CMOS LDO Regulator, delivers a guaranteed 600mA 
 * [Nanjing Micro One Electronics Inc ME6211] LDO Regulator - Datasheet claims it is a maximum of 500mA typical; however, it only gives data for operation up to 200mA. So far the manufacturer's site, http://www.microne.com.cn, does not allow access.
 
-## Technical
+## Technical - Self Study Class
 * [SPI Interface](https://www.analog.com/media/en/technical-documentation/application-notes/AN-1248.pdf) by Miguel Usach of Analog Devices, Application Note AN-1248.
 * [SPI Tutorial - www.corelis.com](https://www.corelis.com/education/tutorials/spi-tutorial/)
 * [SPI Tutorial for Arduino and ESP8266](https://diyi0t.com/spi-tutorial-for-arduino-and-esp8266/)
