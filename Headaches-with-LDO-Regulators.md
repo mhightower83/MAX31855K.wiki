@@ -1,3 +1,5 @@
+WIP - TODO - Split MAX31855 breakout board points from LDO regulator and move LDO regulator context to main LDO review document
+
 ## Torex Semiconductor's XC6204/XC6205 series
 Datasheet for [Torex Semiconductor's XC6204/XC6205, Mark 4B2X](https://www.torexsemi.com/file/xc6205/XC6204-XC6205.pdf) - LDO regulator, CMOS based. 
 * This part shows up on a lot of ESP8266 development boards and breakout boards. It is on the MAX31855K breakout board that I am using. This board looks like an unbranded version of the Adafruit board; however, it has several component selection differences. It is clearly built to a different bill of materials. The Adafruit schematic shows a TI LP298XS for the LDO regulator, along with 10uF CAPs. My unbranded board uses the Torex Semiconductor's XC6204 with ~0.5uF CAPs. The Adafuit board photo clearly shows different size CAPs on the board and the SMD mark on the LDO does not match up with the TI datasheet. So their schematic may not be current. 
