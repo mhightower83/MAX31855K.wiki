@@ -1,6 +1,4 @@
-Welcome to the MAX31855K wiki!
-
-Not really a Wiki, yet just some notes that have evolved into a journal of observations and thoughts.
+Some notes, that have evolved into a journal of observations and thoughts.
 
 1) I am looking at schematics for three breakout boards for the MAX31855K. 
     * Maxim Integrated makes an evaluation board [MAX31855PMB1](https://www.maximintegrated.com/en/products/sensors/MAX31855PMB1.html), which appears to be the reference design used by other breakout boards. It goes for about $21. Hmm, considering it has the Type-K socket, Electrostatic protection circuit, and pads for additional noise suppression CAPs, maybe this is not a bad choice. However, it looks like it has a 6 week lead time at mouser.
