@@ -1,5 +1,8 @@
 ## [MAX31855PMB1 Peripheral Module](https://www.maximintegrated.com/en/products/sensors/MAX31855PMB1.html/product-details/tabs-3)
 At first, I thought of the MAX31855PMB1 as just an evaluation or breakout board; however, after looking at their web page I notice the "Peripheral Module" description. This module is relatively complete. When you consider it has a proper Type K thermocouple jack on the board and it has a reasonable price of ~$20 US this is a good 4 layer board and the design is more complete than the other breakout boards. I think it is better than the Sparkfun and Adafruit breakout boards. Usually, when I see a Manufactures's evaluation or break-out board, the price is not within reason for a hobbyist's budget. Because of the product description, this appears to be targeted as a regular product.
+
+
+
 ## Self Study Thermocouple Class
 * [Thermocouple 101 Series](https://www.youtube.com/watch?v=Xp7ZNAc9Fis&list=PL36A224E609F3F7C9&t=0s) - This is nice
   * [Thermocouple 101: Filtering a Thermocouple](https://www.youtube.com/watch?v=8KhqIbwcOhg)
@@ -18,7 +21,8 @@ At first, I thought of the MAX31855PMB1 as just an evaluation or breakout board;
 * [Minimizing Ringing and Crosstalk By Glen Dash](http://www.glendash.com/Dash_of_EMC/Ringing_and_Crosstalk/Ringing_and_Crosstalk.htm)
 * [Rise Time vs. Frequency: What's the Relationship?](https://design.iconnect007.media/index.php/article/59799/rise-time-vs-frequency-whats-the-relationship/59802/?skin=design)
 * [A History of Signal Integrity: One Man's Perspective](http://design.iconnect007.media/index.php/article/56215/a-history-of-signal-integrity-one-mans-perspective/56218/?skin=design)
-
+* [Digilent Pmod™ Interface Specification](https://reference.digilentinc.com/_media/reference/pmod/pmod-interface-specification-1_3_1.pdf), [(old spec)](https://reference.digilentinc.com/reference/pmod/specification) - A specification that includes some elements of SPI Bus
+ 
 ## Datasheets
 * [Torex Semiconductor XC6204/XC6205, Mark 4B2X](https://www.torexsemi.com/file/xc6205/XC6204-XC6205.pdf) - LDO regulator, CMOS based. 
 * [Richtek RT9013](https://www.richtek.com/assets/product_file/RT9013/DS9013-10.pdf), ([backup link](http://web.archive.org/web/20201111225954/https://www.richtek.com/assets/product_file/RT9013/DS9013-10.pdf)) 500mA, Low Dropout, Low Noise Ultra-Fast Without Bypass Capacitor CMOS LDO Regulator
