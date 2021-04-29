@@ -15,4 +15,4 @@
   * [Thermocouple Noise Filtering](http://www.mosaic-industries.com/embedded-systems/microcontroller-projects/temperature-measurement/thermocouple/thermocouple-noise-filter) - wow they used 10uF caps
 ## Strange Noise
 * A fluctuating reading that only goes low. Infrequently swinging below the real value. Monitored over time it may even go near zero or negative. This characterizes my observation for SPI Bus ringing.
-* The Maxim reference design for the MAX3155 shows 150 Ohm Series Resistors on each SPI Bus pin. After adding these my erratic readings went away. So far the Maxium evaluation board is the only one that I have see that has these. 
+* The Maxim reference design for the MAX3155 shows 150 Ohm Series Resistors on each SPI Bus pin. After adding these my erratic readings went away. So far the Maxim evaluation board is the only one that I have seen that has these. 
