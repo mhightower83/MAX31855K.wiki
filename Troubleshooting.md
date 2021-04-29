@@ -1,3 +1,14 @@
 # Troubleshooting
-## Symtoms
-1) Noise
+## References for a Self-study on Thermocouples
+* [Thermocouple 101 Series](https://www.youtube.com/watch?v=Xp7ZNAc9Fis&list=PL36A224E609F3F7C9&t=0s) - This is nice
+  * [Thermocouple 101: Filtering a Thermocouple](https://www.youtube.com/watch?v=8KhqIbwcOhg)
+  * [TI Application Report SLOA123–January 2007](https://www.ti.com/lit/an/sloa123/sloa123.pdf?ts=1617994472958&ref_url=https%253A%252F%252Fwww.google.com%252F) - schematic shows similar thinking
+  * [Thermocouple 101: Compensating for Nonlinearity](https://www.youtube.com/watch?v=buR_mP_cSbo)
+* [Tips: Making Good Thermocouple Measurements in Noisy Environments](https://testunlimited.com/pdf/an/5989-7722EN.pdf) doesn't go very deep
+## Noise
+* A noisy environment appears to be an issue with the MAX31855 and other microvolt measuring devices. 
+* Keep thermocouple and wire away from power line runs
+* Keep thermocouple and wire away from any electrical devices that may radiate RFI.
+* References
+  * [K Type Thermocouple Connector with Noise reduction Filter board](https://lookingforsolutions.com/blogs/news/k-type-thermocouple-connector-with-noise-reduction-filter-board) - Uhh, J336 is a 33uF/6.4V Tantalum CAP. And they have two on the board.
+  * [Thermocouple Noise Filtering](http://www.mosaic-industries.com/embedded-systems/microcontroller-projects/temperature-measurement/thermocouple/thermocouple-noise-filter) - wow they used 10uF caps
