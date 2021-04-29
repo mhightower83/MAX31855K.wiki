@@ -1,4 +1,5 @@
 # Troubleshooting
+[Reference for self-study on thermocouples](References#self-study-thermocouple-class) - good background information
 ## Noise
 * A noisy environment appears to be an issue with the MAX31855 as it is with many microvolt measuring devices. The Maxim reference design for the MAX3155 shows using two ferrites and a 0.01uF capacitor on the thermocouple input pins to the MAX31855. As well as, pads for shunt capacitors. Not all of the breakout boards, that I have seen on the Internet, have a filter circuit. I think having an onboard filter circuit should be selection criteria for picking a board or a strong concentration when laying out a PCB board.
 * Noise pickup will show as a fluctuating reading. Swinging above and below the real value.
