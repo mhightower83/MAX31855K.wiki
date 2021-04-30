@@ -56,4 +56,7 @@ Considerations:
 
 1) I had extra wiring to a second and third header to handle an SPI Display later. Still dealing with some ringing on SPI interface signals. I rewired for a single SPI subordinate, the MAX31855K. Temperature readings are much better. Still ringing. The next step will be to add ferrite to the SCK drive pin and terminator at the ESP8266 MISO pin.
 
-1) SCG events occur after disconnecting scope probes. Probes were connected to CS and SCK. It appears a connection to earth ground, direct or through a capacitor, resolves this problem. Not sure, this issue might be tied to the USB Adapter used.
+1) SCG events occur after disconnecting scope probes. Probes were connected to CS and SCK. It appears a connection to earth ground, direct or through a capacitor (100pF works!), resolves this problem. Not sure, this issue might be tied to the USB Adapter used.
+   *  I think this may be relevant [link](https://www.power.com/node/203681)<br/> 
+      * > Yes you are correct that the ideal isolated system shouldn't have a Y-capacitor across the isolation.  However, due to applications specially for chargers with limited space and cost consideration, Y cap is the best solution for common mode noise filter but it is limited only to 100pF capacitance for safety leakage current limit.  Previously it was 220pF but most of the customers now only allows up to 100pF.
+<br/><br/>Due to symmetrical imbalances, imperfect transformer construction and stray capacitances, the high freq output filters (ceramic caps, ferrite beads) is usually not enough to suppress common mode noise.  The Y cap is providing the shortest return path so that it won't go out of the AC line.  Hopefully this gives you some understanding.  Thank you.
