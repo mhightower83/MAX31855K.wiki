@@ -55,3 +55,7 @@ Considerations:
 1) The SPI Bus ringing appears to be a significant part of my problem. Because of the sharp rise and fall time of the ESP8266 GPIO pins, the ringing was extreme. The addition of 150-ohm resistors to the module side greatly reduced the ringing. Now the temperature data collected does not go low until negative. The 8-hour minimum reading is reasonable. Looking further into SPI Bus termination and back at the Maxim datasheet, I see the input capacitance for the SPI pins is 8pF. I think the series resistors at the SPI pins combined with the 8 pF capacitance of the pin form an AC Terminator. 8pF may not be enough to complete the AC termination of the signal. At a minimum, ringing needs to be completely removed from the SCK.
 
 1) I had extra wiring to a second and third header to handle an SPI Display later. Still dealing with some ringing on SPI interface signals. I rewired for a single SPI subordinate, the MAX31855K. Temperature readings are much better. Still ringing. The next step will be to add ferrite to the SCK drive pin and terminator at the ESP8266 MISO pin.
+
+1) SCG events occur after disconnecting scope probes. Probes were connected to CS and SCK. Ways this could be helping:
+   * Added capacitance from the scope probe 
+   * Added earth ground connection 
