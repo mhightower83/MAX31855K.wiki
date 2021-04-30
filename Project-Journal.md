@@ -56,6 +56,4 @@ Considerations:
 
 1) I had extra wiring to a second and third header to handle an SPI Display later. Still dealing with some ringing on SPI interface signals. I rewired for a single SPI subordinate, the MAX31855K. Temperature readings are much better. Still ringing. The next step will be to add ferrite to the SCK drive pin and terminator at the ESP8266 MISO pin.
 
-1) SCG events occur after disconnecting scope probes. Probes were connected to CS and SCK. Ways this could be helping:
-   * Added capacitance from the scope probe 
-   * Added earth ground connection 
+1) SCG events occur after disconnecting scope probes. Probes were connected to CS and SCK. It appears a connection to earth ground, direct or through a capacitor, resolves this problem. Not sure, this issue might be tied to the USB Adapter used.
