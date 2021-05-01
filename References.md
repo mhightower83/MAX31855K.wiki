@@ -24,6 +24,7 @@ At first, I thought of the MAX31855PMB1 [(datasheet)](https://datasheets.maximin
 * [Digilent Pmod™ Interface Specification](https://reference.digilentinc.com/_media/reference/pmod/pmod-interface-specification-1_3_1.pdf), [(old spec)](https://reference.digilentinc.com/reference/pmod/specification) - A specification that includes some elements of SPI Bus
 * Noise
    * [EEVblog #441​ - How To Track Down Common Mode Noise](https://www.youtube.com/watch?v=BFLZm4LbzQU) - Common Mode Noise is a problem that needs to be recognized. It can be a problem when making temperature measurements as well when we try to use the scope to look at our SPI Bus signals.
+   * [muRata - Common mode noise occurrence](https://www.murata.com/en-us/products/emc/emifil/library/knowhow/basic/chapter05-p2)
 ## Datasheets
 * [Torex Semiconductor XC6204/XC6205, Mark 4B2X](https://www.torexsemi.com/file/xc6205/XC6204-XC6205.pdf) - LDO regulator, CMOS based. 
 * [Richtek RT9013](https://www.richtek.com/assets/product_file/RT9013/DS9013-10.pdf), ([backup link](http://web.archive.org/web/20201111225954/https://www.richtek.com/assets/product_file/RT9013/DS9013-10.pdf)) 500mA, Low Dropout, Low Noise Ultra-Fast Without Bypass Capacitor CMOS LDO Regulator
