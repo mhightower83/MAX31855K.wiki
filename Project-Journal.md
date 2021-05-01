@@ -14,7 +14,7 @@ Some notes, that have evolved into a journal of observations and thoughts.
 <br/><br/>
 Resolved 2 & 3: This problem above was compounded by a bad intermittent Dupont jumper that I used for power. After reseating the jumper, the problem went away. 
 
-4) The MAX31855 datasheet is a bit confusing. It indicates Power-Supply current, Icc, to be 1.5mA MAX yet its absolute maximum power rating is 470.6mW that works out to be 142.4mA. No other Total power draw specified that I can find. The back of my breakout board says 3.3V @ 100mA. I think I'll go with that. :confused: That brings us above 200mV @100mA drop-out rating for the LDO regulator. 
+4) The MAX31855 datasheet is a bit confusing. It indicates Power-Supply current, Icc, to be 1.5mA MAX yet its absolute maximum power rating is 470.6mW that works out to be 142.4mA. No other Total power draw specified that I can find. The back of my breakout board says 3.3V @ 100mA. I think I'll go with that. :confused: That brings us above 200mV @100mA drop-out rating for the LDO regulator. Update: I think the 470.6mW maximum must be from some sort of short circuit or claiming a diode situation. I also don't believe it draws 100mA.
 
 5) Making microvolt measurements in a noisy environment is always a problem. Using a thermocouple is no different. From various posts I have read, it looks like this issue has been shared by many users of the MAX31855. Making microvolt readings with unshielded/untwisted wire seems a bit problematic. I have large swings in readings. An 11-minute average seems to smooth things out. :frowning_face: Update: apparently due to SPI Bus ringing.
     * Initial research I need to review:
