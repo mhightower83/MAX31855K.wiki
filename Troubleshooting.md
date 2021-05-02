@@ -10,8 +10,10 @@
   * [K Type Thermocouple Connector with Noise reduction Filter board](https://lookingforsolutions.com/blogs/news/k-type-thermocouple-connector-with-noise-reduction-filter-board) - Uhh, J336 is a 33uF/6.4V Tantalum CAP. And they have two on the board.
   * [Thermocouple Noise Filtering](http://www.mosaic-industries.com/embedded-systems/microcontroller-projects/temperature-measurement/thermocouple/thermocouple-noise-filter) - wow they used 10uF caps
 ## Strange Noise
-* A fluctuating reading that only goes low. Infrequently swinging below the real value. Monitored over time it may even go near zero or negative. If you take the maximum value of a set of recent samples, you have a realistic value. This characterizes my observation for when I had problems with SPI Bus ringing.
-* The Maxim reference design for the MAX3155 shows 150 Ohm Series Resistors on each SPI Bus pin. After adding these my erratic readings went away. So far the Maxim evaluation board is the only one that I have seen that has these. 
+A fluctuating reading that only goes low. Infrequently swinging below the real value. Monitored over time it may even go near zero or negative. If you take the maximum value of a set of recent samples, you have a realistic value. This characterizes my observation for when I had problems with SPI Bus ringing.
+  * I see a lot of ringing at each SCK and SS transition. And, each one is coupled into the other signals.
+  * The Maxim reference design for the MAX3155 shows 150 Ohm Series Resistors on each SPI Bus pin. After adding these my erratic readings went away. So far the Maxim evaluation board is the only one that I have seen that has these. 
+  * Adding the series resistors reduces the current spikes from SPI Bus signal switching. There may be insufficient bypass-caps on the ESP8266 module.
 
 ## SCG, Short-Circuit to Ground Indicator
 I got these for a while. I tried several MAX31855 boards, all would do this and I had no short-circuit to the ground. The problem appears to be tied to one USB Power Adapter. I discovered that the problem would disappear when I connected the oscilloscope ground to the ESP8266 power gound. In the end, all it took to make the problem disappear with that adapter was a 100pF capacitor between the ESP8266 power ground and earth ground. 
