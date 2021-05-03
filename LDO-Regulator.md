@@ -15,7 +15,7 @@ For additional information and reference:
   * Also supporting the idea of using type X7R ceramic CAPs, the _Component List_ (Bill of materials) for the MAX31855PMB1 Peripheral Module (AKA Breakout board) also specifies them. I have since found some older WeMos Mini schematics that show the 1&#x03BC;F as an [X7R](https://escapequotes.net/wp-content/uploads/2017/06/esp8266-wemos-d1-mini-pro-schematics.png) though the LDO is different.
 
 ## Torex's Datasheet TMI Breakdown
-For a deeper discussion on the XC6205 go [here](https://github.com/mhightower83/Arduino-ESP8266-misc/wiki/XC6204-LDO-Regulator)
+For a deeper discussion on the XC6204 go [here](https://github.com/mhightower83/Arduino-ESP8266-misc/wiki/XC6204-LDO-Regulator)
 
 ## Unbranded MAX31855K Breakout Board Change Summary
 1) The two ~0.5&#x03BC;F ceramic CAPs are almost okay. The net value falls just under 1&#x03BC;F. This may be due to part tolerances. To guarantee stability, add an additional CAP to make the net value, a temperature stable value over 1.0&#x03BC;F.
