@@ -1,10 +1,21 @@
 ## Ready-made MAX31855 module/breakout boards
 
-Maxim [MAX31855PMB1 Peripheral Module](https://www.maximintegrated.com/en/products/sensors/MAX31855PMB1.html), [Module Datasheet](https://datasheets.maximintegrated.com/en/ds/MAX31855PMB1.pdf), [Module Datasheet - Schematic page](https://datasheets.maximintegrated.com/en/ds/MAX31855PMB1.pdf#page=3)
+**Maxim [MAX31855PMB1 Peripheral Module](https://www.maximintegrated.com/en/products/sensors/MAX31855PMB1.html), [Module Datasheet](https://datasheets.maximintegrated.com/en/ds/MAX31855PMB1.pdf), [Module Datasheet - Schematic page](https://datasheets.maximintegrated.com/en/ds/MAX31855PMB1.pdf#page=3)**
 
-Sparkfun (TBA)
+This appears to be positioned as an evaluation board, peripheral module, and reference design. This appears to be the reference design used by other breakout boards. It goes for about $21. This is not a bad price when you consider it has the Type-K socket, Electrostatic protection circuit, pads for additional noise suppression CAPs, and series resistors on the SPI Bus signals (these appear to help with noise).
 
-Digilent Pmod TC1 (Revision A), [Pmod TC1 Reference Manual](https://reference.digilentinc.com/reference/pmod/pmodtc1/reference-manual#pmod_tc1_reference_manual), [Schematic of the Pmod TC1](https://reference.digilentinc.com/_media/reference/pmod/pmodtc1/pmodtc1_sch.pdf)
+**Sparkfun [Thermocouple Breakout - MAX31855K](https://www.sparkfun.com/products/13266), [Schematic](https://cdn.sparkfun.com/datasheets/Sensors/Temp/SparkFun_Thermocouple_Breakout_v10.pdf)**
 
-Adafruit (TBA)
+Compared to the Maxim board, this board is missing the electrostatic protection circuit, comprised of a duel [TVS diode](https://www.onsemi.com/pdf/datasheet/nup2105l-d.pdf) and the mini thermocouple socket is an optional addition you solder on. The pads for two optional shunt capacitors in the filter circuit are also missing. From photo's this board looks like it is two layers. The backside is a ground plane. The top side has ground surrounding traces. It looks like the layout has excellent separation of the analog measurement side from the digital side. They did a good job of keeping the Analog traces away from the Digital. 
 
+The Sparkfun has a [10K pull-up on CS](https://cdn.sparkfun.com/datasheets/Sensors/Temp/SparkFun_Thermocouple_Breakout_v10.pdf). 
+For HSPI pins GPIO15 is the hardware SS (Subordinate Select). The required pull-down resistor for booting on GPIO15 and the 10K pull-up on the breakout board will leave GPIO15 at an undefined logic level at boot time. This will most likely result in a boot failure or unreliable booting. You will need to use another GPIO pin for ChipSelect. Or you could easily remove the resistor with a hot soldering iron. 
+
+**Digilent Pmod TC1 (Revision A), [Pmod TC1 Reference Manual](https://reference.digilentinc.com/reference/pmod/pmodtc1/reference-manual#pmod_tc1_reference_manual), [Schematic of the Pmod TC1](https://reference.digilentinc.com/_media/reference/pmod/pmodtc1/pmodtc1_sch.pdf)**
+
+**Adafruit [Thermocouple Amplifier MAX31855 breakout board](https://www.adafruit.com/product/269), [Schematic](https://learn.adafruit.com/assets/35637)**
+
+The Adafruit breakout board has an onboard LDO regulator and level conversion components for both the SCLK and CS SPI bus signals. Compared to the Maxim board, this board is missing the electrostatic protection circuit, comprised of a duel [TVS diode](https://www.onsemi.com/pdf/datasheet/nup2105l-d.pdf). The pads for two optional shunt capacitors in the filter circuit are also missing. 
+It has screw-down terminals in place of a mini Type-K socket.  
+
+Additionally, it has a resistor and diode network to perform level conversion for both SCLK and CS. I had concerns about the use of a 1N4148 instead of a Schottky Diode, this [Electronics StackExchange Q/A](https://electronics.stackexchange.com/questions/257131/is-it-possible-to-use-a-simple-diode-and-pullup-resistor-to-level-shift-down-in) supports my concerns. This also, will not work with the HSPI option on the ESP8266. The pull-down resistor on GPIO15 and the pull-up in the level converter create an undefined logic level. You will need to use another GPIO pin for ChipSelect.
