@@ -36,3 +36,4 @@ Unbranded MAX31855K Breakout Board Change Summary
 1) The two ~0.5&#x03BC;F ceramic CAPs are almost okay. The net value falls just under 1&#x03BC;F. This may be due to part tolerances. To guarantee stability, add an additional CAP to make the net value, a temperature stable value over 1.0&#x03BC;F.
 2) The breakout board is missing a CAP for CIN. Add a CIN to the backside of the board where the header is connected.
 3) The MAX31855 is missing a 0.1&#x03BC;F bypass CAP. This value would have a different resonant frequency than the ~0.5&#x03BC;F CAP. I don't know if it matters. No harm in paring one on to the existing CAP near the chip.
+4) Added 150 Ohm resistors to the off-board SPI Bus connector: SS, SCK, and SDO.
