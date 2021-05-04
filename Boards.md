@@ -13,7 +13,11 @@ For HSPI pins GPIO15 is the hardware SS (Subordinate Select). The required pull-
 
 **Digilent Pmod TC1 (Revision A), [Pmod TC1 Reference Manual](https://reference.digilentinc.com/reference/pmod/pmodtc1/reference-manual#pmod_tc1_reference_manual), [Schematic of the Pmod TC1](https://reference.digilentinc.com/_media/reference/pmod/pmodtc1/pmodtc1_sch.pdf)**
 
-TBA
+TBA.  
+
+The "T+/T-" terminals only have a single capacitor for filtering the thermocouple connection. 
+
+It has a PI filter on the 3.3V supply line. I think this is a good addition when you consider that the MAX31855 is really an analog and digital device. Isolating the digital supply noise from the rest of your system is a good idea when you are trying to measure microvolts.
 
 **Adafruit [Thermocouple Amplifier MAX31855 breakout board](https://www.adafruit.com/product/269), [Schematic](https://learn.adafruit.com/assets/35637)**
 
@@ -21,3 +25,7 @@ The Adafruit breakout board has an onboard LDO regulator and level conversion co
 It has screw-down terminals in place of a mini Type-K socket.  
 
 Additionally, it has a resistor and diode network to perform level conversion for both SCLK and CS. I had concerns about the use of a 1N4148 instead of a Schottky Diode, this [Electronics StackExchange Q/A](https://electronics.stackexchange.com/questions/257131/is-it-possible-to-use-a-simple-diode-and-pullup-resistor-to-level-shift-down-in) supports my concerns. This also, will not work with the HSPI option on the ESP8266. The pull-down resistor on GPIO15 and the pull-up in the level converter create an undefined logic level. You will need to use another GPIO pin for ChipSelect.
+
+**Unbranded breakout board**
+
+There are breakout boards that appear to be clones based on Adafruit's open-source design. The boards I have seen, do not adhere to their parts list values.
