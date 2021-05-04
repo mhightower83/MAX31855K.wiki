@@ -17,7 +17,7 @@ TBA.
 
 The "T+/T-" terminals only have a single capacitor for filtering the thermocouple connection. 
 
-It has a PI filter on the 3.3V supply line. I think this is a good addition when you consider that the MAX31855 is really an analog and digital device. Isolating the digital supply noise from the rest of your system is a good idea when you are trying to measure microvolts.
+It has a _&pi; filter_ on the 3.3V supply line. I think this is a good addition when you consider that the MAX31855 is really an analog and digital device. Isolating the digital supply noise from the rest of your system is a good idea when you are trying to measure microvolts.
 
 **Adafruit [Thermocouple Amplifier MAX31855 breakout board](https://www.adafruit.com/product/269), [Schematic](https://learn.adafruit.com/assets/35637)**
 
