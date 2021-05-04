@@ -24,7 +24,7 @@ It has a PI filter on the 3.3V supply line. I think this is a good addition when
 The Adafruit breakout board has an onboard LDO regulator and level conversion components for both the SCLK and CS SPI bus signals. Compared to the Maxim board, this board is missing the electrostatic protection circuit, comprised of a duel [TVS diode](https://www.onsemi.com/pdf/datasheet/nup2105l-d.pdf). The pads for two optional shunt capacitors in the filter circuit are also missing. 
 It has screw-down terminals in place of a mini Type-K socket.  
 
-Additionally, it has a resistor and diode network to perform level conversion for both SCLK and CS. I had concerns about the use of a 1N4148 instead of a Schottky Diode, this [Electronics StackExchange Q/A](https://electronics.stackexchange.com/questions/257131/is-it-possible-to-use-a-simple-diode-and-pullup-resistor-to-level-shift-down-in) supports my concerns. This also, will not work with the HSPI option on the ESP8266. The pull-down resistor on GPIO15 and the pull-up in the level converter create an undefined logic level. You will need to use another GPIO pin for ChipSelect.
+Regarding the resistor/diode network for performing level conversion for both SCLK and CS. I had concerns about the use of a 1N4148 instead of a Schottky Diode, this [Electronics StackExchange Q/A](https://electronics.stackexchange.com/questions/257131/is-it-possible-to-use-a-simple-diode-and-pullup-resistor-to-level-shift-down-in) supports my concerns. This also, will not work with the HSPI option on the ESP8266. The pull-down resistor on GPIO15 and the pull-up in the level converter create an undefined logic level. You will need to use another GPIO pin for ChipSelect.
 
 **Unbranded breakout board**
 
