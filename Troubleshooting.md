@@ -17,3 +17,8 @@ A fluctuating reading that only goes low. Infrequently swinging below the real v
 
 ## SCG, Short-Circuit to Ground Indicator
 I got these for a while. I tried several MAX31855 boards, all would do this and I had no short-circuit to the ground. The problem appears to be tied to one USB Power Adapter. I discovered that the problem would disappear when I connected the oscilloscope ground to the ESP8266 power gound. In the end, all it took to make the problem disappear with that adapter was a 100pF capacitor between the ESP8266 power ground and earth ground. 
+
+## Links to Other Issues
+[Grounded thermocouple vs “grounded” thermocouple](https://electronics.stackexchange.com/questions/101770/grounded-thermocouple-vs-grounded-thermocouple/101780#101780)
+
+[Thermocouple noise causing spurious reading with SSR](https://electronics.stackexchange.com/questions/360148/thermocouple-noise-causing-spurious-reading-with-ssr)
