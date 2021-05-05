@@ -6,7 +6,7 @@ The only boards I have and have tested with are the "Maxim MAX31855PMB1 Peripher
 
 This appears to be positioned as an evaluation board, peripheral module, and reference design. This appears to be the reference design used by other breakout boards. It goes for about $21. This is a good value when you consider it has the Type-K socket, Electrostatic protection circuit, pads for additional noise suppression CAPs, 4 layer board, and series resistors on the SPI Bus signals (these appear to help with noise).
 
-Usually, when I see a Manufactures's evaluation or break-out board, the price is not within reason for a hobbyist's budget. This appears to be positioned as a regular product, not just an evaluation board.
+Usually, when I see a Manufactures's evaluation or break-out board, the price is not within reason for a hobbyist's budget. This one is competitively priced when you consider the additional features and quality. It appears to be positioned as a regular product, not just an evaluation board.
 
 **Sparkfun [Thermocouple Breakout - MAX31855K](https://www.sparkfun.com/products/13266), [Schematic](https://cdn.sparkfun.com/datasheets/Sensors/Temp/SparkFun_Thermocouple_Breakout_v10.pdf)**
 
