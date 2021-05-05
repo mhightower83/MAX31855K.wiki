@@ -24,7 +24,8 @@
    * [EEVblog #441​ - How To Track Down Common Mode Noise](https://www.youtube.com/watch?v=BFLZm4LbzQU) - Common Mode Noise is a problem that needs to be recognized. It can be a problem when making temperature measurements as well when we try to use the scope to look at our SPI Bus signals.
    * [muRata - Common mode noise occurrence](https://www.murata.com/en-us/products/emc/emifil/library/knowhow/basic/chapter05-p2)
 ## Datasheets
-* Maxim [MAX31855PMB1 Peripheral Module](https://www.maximintegrated.com/en/products/sensors/MAX31855PMB1.html/product-details/tabs-3)
+* Maxim [MAX31855PMB1 Peripheral Module](https://www.maximintegrated.com/en/products/sensors/MAX31855PMB1.html), [Module Datasheet](https://datasheets.maximintegrated.com/en/ds/MAX31855PMB1.pdf), [Module Datasheet - Schematic page](https://datasheets.maximintegrated.com/en/ds/MAX31855PMB1.pdf#page=3)
+* Maxim [MAX31855](https://www.maximintegrated.com/en/products/interface/sensor-interface/MAX31855.html), [Part Datasheet](https://datasheets.maximintegrated.com/en/ds/MAX31855.pdf)
 * [Torex Semiconductor XC6204/XC6205, Mark 4B2X](https://www.torexsemi.com/file/xc6205/XC6204-XC6205.pdf) - LDO regulator, CMOS based. 
 * [Richtek RT9013](https://www.richtek.com/assets/product_file/RT9013/DS9013-10.pdf), ([backup link](http://web.archive.org/web/20201111225954/https://www.richtek.com/assets/product_file/RT9013/DS9013-10.pdf)) 500mA, Low Dropout, Low Noise Ultra-Fast Without Bypass Capacitor CMOS LDO Regulator
 * [Diodes International AP2112](https://www.diodes.com/assets/Datasheets/AP2112.pdf) CMOS LDO Regulator, delivers a guaranteed 600mA 
