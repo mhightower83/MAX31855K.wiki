@@ -23,7 +23,7 @@ The "T+/T-" terminals only have a single capacitor for filtering the thermocoupl
 
 It has a _&pi; filter_ on the 3.3V supply line. This is a good addition when you consider that the MAX31855 is really an analog and digital device. I think at least trying to isolating your system's digital supply noise from the MAX31855 is a good idea when you are trying to measure microvolts.
 
-**Adafruit [Thermocouple Amplifier MAX31855 breakout board](https://www.adafruit.com/product/269), [Schematic](https://learn.adafruit.com/assets/35637)**
+**Adafruit [Thermocouple Amplifier MAX31855 breakout board](https://www.adafruit.com/product/269), [Schematic](https://learn.adafruit.com/assets/35637), [Open source design](https://github.com/adafruit/Adafruit-MAX31855-breakout-board)**
 
 The Adafruit breakout board has an onboard LDO regulator and level conversion components for both the SCLK and CS SPI bus signals. Compared to the Maxim board, this board is missing the electrostatic protection circuit, comprised of a duel [TVS diode](https://www.onsemi.com/pdf/datasheet/nup2105l-d.pdf). The pads for two optional shunt capacitors in the filter circuit are also missing. 
 It has screw-down terminals in place of a mini Type-K socket.  
