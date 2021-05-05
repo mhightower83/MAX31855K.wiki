@@ -41,4 +41,4 @@ Unbranded MAX31855K Breakout Board Change Summary
 2) The breakout board is missing a CAP for CIN. Add a CIN to the backside of the board where the header is connected.
 3) The MAX31855 is missing a 0.1&#x03BC;F bypass CAP. This value would have a different resonant frequency than the ~0.5&#x03BC;F CAP. I don't know if it matters. No harm in paring one on to the existing CAP near the chip.
 4) Added 150 Ohm resistors to the off-board SPI Bus connector: SS, SCK, and SDO.
-5) Make it more suitable for ESP8266. Converted to 3.3Volt logic operation only. Removed two pull-up resistors and replace two diodes with 0-ohm shunts.
+5) Make it more suitable for use with the ESP8266. Converted to 3.3Volt logic operation only. Removed two pull-up resistors and replace two diodes with 0-ohm shunts. With these changes, HSPI should work with GPIO15 for Hardware CS.
