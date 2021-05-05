@@ -6,6 +6,12 @@ This library provides general access to probe and device temperatures as an inte
 
 Floating-point values are also available. Functions are provided for converting the straight-line approximation slope-based values returned by the MAX31955K to a linearized value based on the ITS90 polynomial [table](https://srdata.nist.gov/its90/download/allcoeff.tab) for the Type-K Thermocouple. See [NIST ITS-90 Thermocouple Database](https://srdata.nist.gov/its90/main/its90_main_page.html) for more details.
 
+This Library is coded to support Arduino or Arduino ESP8266; however, I have only used it with the ESP8266.
+
+Both hardware and software SPI Bus implementations are supported. 
+
+On the ESP8266 when using HSPI with hardware CS, be very careful with GPIO15 as ChipSelect. For this to work, you must **not** have any pull-up resistors on that pin! If you do, your device most likely will not boot. See [Boards]()
+
 [Boards](https://github.com/mhightower83/MAX31855K/wiki/Boards)
 
 [Troubleshooting](Troubleshooting#troubleshooting)
