@@ -10,7 +10,7 @@ This Library is coded to support Arduino or Arduino ESP8266; however, I have onl
 
 Both hardware and software SPI Bus implementations are supported. 
 
-On the ESP8266 when using HSPI with hardware CS, be very careful with GPIO15 as ChipSelect. For this to work, you must **not** have any pull-up resistors on that pin! If you do, your device most likely will not boot. See [Boards]()
+On the ESP8266 when using HSPI with hardware CS, be very careful with GPIO15 as ChipSelect. For this to work, you must **not** have any pull-up resistors on that pin! If you do, your device most likely will not boot. See [Boards](https://github.com/mhightower83/MAX31855K/wiki/Boards) for some examples of problem boards.
 
 [Boards](https://github.com/mhightower83/MAX31855K/wiki/Boards)
 
