@@ -24,6 +24,9 @@
    * [EEVblog #441​ - How To Track Down Common Mode Noise](https://www.youtube.com/watch?v=BFLZm4LbzQU) - Common Mode Noise is a problem that needs to be recognized. It can be a problem when making temperature measurements as well when we try to use the scope to look at our SPI Bus signals.
    * [muRata - Common mode noise occurrence](https://www.murata.com/en-us/products/emc/emifil/library/knowhow/basic/chapter05-p2)
 ## Datasheets
-* Maxim [MAX31855PMB1 Peripheral Module](https://www.maximintegrated.com/en/products/sensors/MAX31855PMB1.html), [Module Datasheet](https://datasheets.maximintegrated.com/en/ds/MAX31855PMB1.pdf), [Module Datasheet - Schematic page](https://datasheets.maximintegrated.com/en/ds/MAX31855PMB1.pdf#page=3)
 * Maxim [MAX31855](https://www.maximintegrated.com/en/products/interface/sensor-interface/MAX31855.html), [Part Datasheet](https://datasheets.maximintegrated.com/en/ds/MAX31855.pdf)
+* Maxim [MAX31855PMB1 Peripheral Module](https://www.maximintegrated.com/en/products/sensors/MAX31855PMB1.html), [Module Datasheet](https://datasheets.maximintegrated.com/en/ds/MAX31855PMB1.pdf), [Module Datasheet - Schematic page](https://datasheets.maximintegrated.com/en/ds/MAX31855PMB1.pdf#page=3)
+* Sparkfun [Thermocouple Breakout - MAX31855K](https://www.sparkfun.com/products/13266), [Schematic](https://cdn.sparkfun.com/datasheets/Sensors/Temp/SparkFun_Thermocouple_Breakout_v10.pdf)
+* Digilent Pmod TC1 (Revision A), [Pmod TC1 Reference Manual](https://reference.digilentinc.com/reference/pmod/pmodtc1/reference-manual#pmod_tc1_reference_manual), [Schematic of the Pmod TC1](https://reference.digilentinc.com/_media/reference/pmod/pmodtc1/pmodtc1_sch.pdf)
+* Adafruit [Thermocouple Amplifier MAX31855 breakout board](https://www.adafruit.com/product/269), [Schematic](https://learn.adafruit.com/assets/35637)
 * [Torex Semiconductor XC6204/XC6205, Mark 4B2X](https://www.torexsemi.com/file/xc6205/XC6204-XC6205.pdf) - LDO regulator, CMOS based. 
