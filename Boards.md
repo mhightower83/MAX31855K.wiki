@@ -32,9 +32,8 @@ Regarding the resistor/diode network for performing level conversion for both SC
 
 **Unbranded breakout board**
 
-There are breakout boards that appear to be clones based on Adafruit's open-source design. The boards I have seen, do not adhere to their parts list values.
-
-My unbranded MAX31855K breakout board uses the [Torex XC6204, Mark 4B2X](https://www.torexsemi.com/file/xc6205/XC6204-XC6205.pdf) for the  LDO regulator. This part appears on a lot of and breakout boards and ESP8266 development boards (tangent - bad choice for ESP8266). This unbranded board uses the Torex Semiconductor's XC6204 with ~0.89&#x03BC;F output capacitor. Per most datasheets of similar CMOS LDOs, this value must be >= 1.0&#x03BC;F. The input capacitor is also missing. The datasheet calls for a minimum of 0.1&#x03BC;F; however, most of the test data presented was done with 1.0&#x03BC;F. Also, most datasheets recommend when using a ceramic to use an X7R or X5R dielectric capacitor. These are more temperature-stable.
+There are breakout boards that appear to be clones based on Adafruit's open-source design. The unbranded MAX31855K breakout board I have does not follow their parts list value.
+It uses the [Torex XC6204, Mark 4B2X](https://www.torexsemi.com/file/xc6205/XC6204-XC6205.pdf) for the  LDO regulator. This part appears on a lot of and breakout boards and ESP8266 development boards (tangent - bad choice for ESP8266). This unbranded board uses the Torex Semiconductor's XC6204 with ~0.89&#x03BC;F output capacitor. Per most datasheets of similar CMOS LDOs, this value must be >= 1.0&#x03BC;F. The input capacitor is also missing. The datasheet calls for a minimum of 0.1&#x03BC;F; however, most of the test data presented was done with 1.0&#x03BC;F. Also, most datasheets recommend when using a ceramic to use an X7R or X5R dielectric capacitor. These are more temperature-stable.
 
 Unbranded MAX31855K Breakout Board Change Summary
 1) The two ~0.5&#x03BC;F ceramic CAPs are almost okay. The net value falls just under 1&#x03BC;F. This may be due to part tolerances. To guarantee stability, add an additional CAP to make the net value, a temperature stable value over 1.0&#x03BC;F.
