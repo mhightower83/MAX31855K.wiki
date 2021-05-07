@@ -5,6 +5,7 @@ The only boards I have and have tested with are the "Maxim MAX31855PMB1 Peripher
 **Maxim [MAX31855PMB1 Peripheral Module](https://www.maximintegrated.com/en/products/sensors/MAX31855PMB1.html), [Module Datasheet](https://datasheets.maximintegrated.com/en/ds/MAX31855PMB1.pdf), [Module Datasheet - Schematic page](https://datasheets.maximintegrated.com/en/ds/MAX31855PMB1.pdf#page=3)**
 
 This appears to be positioned as an evaluation board, peripheral module, and reference design. This appears to be the reference design used by other breakout boards. It goes for about $21. This is a good value when you consider it has the Type-K socket, Electrostatic protection circuit, pads for additional noise suppression CAPs, 4 layer board, and series resistors on the SPI Bus signals. These appear to help with noise, ringing, on the SPI Bus.
+Since the temperature at the end of the thermocouple wire (cold-junction) needs to be measured, I see the PCB-mounted mini Type-K jack on the board as a plus because it can help thermally couple the Type-K plug temperature to the board and thus the IC measuring the cold-junction/ambient temperature.
 
 Usually, when I see a Manufactures's evaluation or break-out board, the price is not within reason for a hobbyist's budget. This one is competitively priced when you consider the additional features and quality. It appears to be positioned as a regular product, not just an evaluation board.
 
