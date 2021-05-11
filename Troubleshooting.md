@@ -21,4 +21,4 @@ I got these for a while. I tried several MAX31855 boards, all would do this and 
 ## Links to Other Issues
 [Grounded thermocouple vs “grounded” thermocouple](https://electronics.stackexchange.com/questions/101770/grounded-thermocouple-vs-grounded-thermocouple/101780#101780)
 
-[Thermocouple noise causing spurious reading with SSR](https://electronics.stackexchange.com/questions/360148/thermocouple-noise-causing-spurious-reading-with-ssr)
+[Thermocouple noise causing spurious reading with Solid State Relay (SSR)](https://electronics.stackexchange.com/questions/360148/thermocouple-noise-causing-spurious-reading-with-ssr)
