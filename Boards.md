@@ -1,5 +1,5 @@
 ## Ready-made MAX31855 module/breakout boards
-The only boards I have and have tested with are the "Maxim MAX31855PMB1 Peripheral Module"(brand new, TODO: test it) and the "Unbranded MAX31855K Breakout Board". On all other boards, I have only reviewed schematics and online data.
+The only boards I have and have tested with are the "Maxim MAX31855PMB1 Peripheral Module"(brand new, TODO: test it) and the "Unbranded MAX31855K Breakout Board". On all other boards, I have only reviewed schematics and online data. There are more out there, this list of boards is just the ones I have spent time reviewing their schematics.
 
 
 **Maxim [MAX31855PMB1 Peripheral Module](https://www.maximintegrated.com/en/products/sensors/MAX31855PMB1.html), [Module Datasheet](https://datasheets.maximintegrated.com/en/ds/MAX31855PMB1.pdf), [Module Datasheet - Schematic page](https://datasheets.maximintegrated.com/en/ds/MAX31855PMB1.pdf#page=3)**
