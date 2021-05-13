@@ -20,8 +20,6 @@ For other Arduino boards, this may be fine; however, for the ESP8266 using HSPI,
 ## Digilent Pmod TC1 (Revision A)
 **Digilent Pmod TC1 (Revision A), [Pmod TC1 Reference Manual](https://reference.digilentinc.com/reference/pmod/pmodtc1/reference-manual#pmod_tc1_reference_manual), [Schematic of the Pmod TC1](https://reference.digilentinc.com/_media/reference/pmod/pmodtc1/pmodtc1_sch.pdf)**
 
-TBA.  
-
 The "T+/T-" terminals only have a single capacitor for filtering the thermocouple connection. 
 
 It has a _&pi; filter_ on the 3.3V supply line. This is a good addition when you consider that the MAX31855 is really an analog and digital device. I think at least trying to isolating your system's digital supply noise from the MAX31855 is a good idea when you are trying to measure microvolts.
