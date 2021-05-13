@@ -1,4 +1,4 @@
-# MAX31855K Library
+# MAX31855K Library Wiki
 At this time I leave all the minutiae details of this MAX31855K Library to the source code. Start with the `MAX31855K.h` file.
 
 This library provides general access to probe and device temperatures as an integer value of the real value times 10K. Look for the functions ending in ...`X10K`. By multiplying the decimal value by 10,000, the result preserves the full precision of the value. This allows for the use of quick integer computations when needed. Remember to multiply by `1E-04` when used in a _float_ expression.
