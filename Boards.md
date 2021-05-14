@@ -24,7 +24,8 @@ The "T+/T-" terminals only have a single capacitor for filtering the thermocoupl
 
 It has a _&pi; filter_ on the 3.3V supply line. This is a good addition when you consider that the MAX31855 is really an analog and digital device. I think at least trying to isolating your system's digital supply noise from the MAX31855 is a good idea when you are trying to measure microvolts.
 
-Chip-Select has a 10K pull-up resistor. If using HSPI on the ESP8266, you will either need to: use Soft Chip-Select, remove the Resistor, or select a pin other than GPIO15.
+Chip-Select has a 10K pull-up resistor. 
+See Troubleshooting - [ESP8266 Will Not Boot](https://github.com/mhightower83/MAX31855K/wiki/Troubleshooting#esp8266-will-not-boot) for details.
 
 ## Adafruit Thermocouple Amplifier MAX31855 breakout board
 Adafruit [Thermocouple Amplifier MAX31855 breakout board](https://www.adafruit.com/product/269), [Schematic](https://learn.adafruit.com/assets/35637), [Open source design](https://github.com/adafruit/Adafruit-MAX31855-breakout-board)
