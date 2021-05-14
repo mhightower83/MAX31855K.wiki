@@ -1,5 +1,7 @@
 # Ready-made MAX31855 module/breakout boards
-The only boards I have and have tested with are the "Maxim MAX31855PMB1 Peripheral Module"(brand new, TODO: test it) and the "Unbranded MAX31855K Breakout Board". On all other boards, I have only reviewed schematics and online data. There are more out there, this list of boards is just the ones I have spent time reviewing their schematics.
+The only boards I have and have tested with are the "Maxim MAX31855PMB1 Peripheral Module"(brand new, TODO: test it) and the "Unbranded MAX31855K Breakout Board". On all other boards, I have only reviewed schematics and online data. There are more out there, this list of boards is just the ones I have spent time reviewing their schematics. 
+
+Note, It appears to be a popular practice to put a pull-up resistor on Chip-Select. Three of the four boards I looked at did this. This will not work with HSPI on an ESP8266. See Troubleshooting - [ESP8266 Will Not Boot](https://github.com/mhightower83/MAX31855K/wiki/Troubleshooting#esp8266-will-not-boot) for specifics.
 
 ## MAX31855PMB1 Peripheral Module
 Maxim [MAX31855PMB1 Peripheral Module](https://www.maximintegrated.com/en/products/sensors/MAX31855PMB1.html), [Module Datasheet](https://datasheets.maximintegrated.com/en/ds/MAX31855PMB1.pdf), [Module Datasheet - Schematic page](https://datasheets.maximintegrated.com/en/ds/MAX31855PMB1.pdf#page=3)
