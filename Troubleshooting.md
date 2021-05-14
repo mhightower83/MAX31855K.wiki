@@ -21,9 +21,9 @@ I got these for a while. I tried several MAX31855 boards, all would do this and 
 ## ESP8266 Will Not Boot
 Some peripheral boards have a pull-up resistor on Chip-Select. For most Arduino boards this may be fine; however, on the ESP8266 when using HSPI, pin GPIO15 is the Hardware SS (Subordinate Select). When Chip-Select from the MAX31855K board is connected to GPIO15, the ESP8266, in most cases, will not boot.
 The GPIO15 pin has a special purpose at boot time. To boot off the flash (vs. booting into program mode).
-GPIO15 **must be held low** or the device may come up in program mode. Most ESP8266 Development boards have a ~10K pull-down resistor on this pin. 
+GPIO15 **must be held low** or the device may come up in program mode. Most ESP8266 Development boards have a ~10K pull-down resistor on this pin. Combining the pull-down resistor with a pull-up resistor will results in an undefined logic level at boot time.
 
-You will either need to select a different GPIO pin for SS and do a Soft Chip-Select or remove the Chip-Select pull-up resistor from the MAX31855K breakout board.
+You will either need to: select a different GPIO pin for SS and do a Soft Chip-Select - or - remove the Chip-Select pull-up resistor from the MAX31855K breakout board.
 <!--
 In contrast, _some_ MAX31855 breakout boards have a pull-up resistor on board for Chip-Select.
 -->
