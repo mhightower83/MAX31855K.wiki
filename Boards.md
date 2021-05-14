@@ -17,6 +17,8 @@ Compared to the Maxim board, this board is missing the ESD protection circuit, a
 The Sparkfun has a [10K pull-up on CS](https://cdn.sparkfun.com/datasheets/Sensors/Temp/SparkFun_Thermocouple_Breakout_v10.pdf). 
 For other Arduino boards, this may be fine; however, for the ESP8266 using HSPI, pin GPIO15 is the hardware SS (Subordinate Select). With the combined, pull-down resistor (required for booting - is present on all ESP8266 Development Boards) on GPIO15 and the 10K pull-up on the breakout board, the GPIO15 pin is at an undefined logic level at boot time. This will most likely result in a boot failure or unreliable booting. You will need to use another GPIO pin for ChipSelect. Or you could easily remove the resistor with a hot soldering iron. 
 
+See Troubleshooting - [ESP8266 Will Not Boot](https://github.com/mhightower83/MAX31855K/wiki/Troubleshooting#esp8266-will-not-boot) for details.
+
 ## Digilent Pmod TC1 (Revision A)
 **Digilent Pmod TC1 (Revision A), [Pmod TC1 Reference Manual](https://reference.digilentinc.com/reference/pmod/pmodtc1/reference-manual#pmod_tc1_reference_manual), [Schematic of the Pmod TC1](https://reference.digilentinc.com/_media/reference/pmod/pmodtc1/pmodtc1_sch.pdf)**
 
@@ -33,7 +35,7 @@ Adafruit [Thermocouple Amplifier MAX31855 breakout board](https://www.adafruit.c
 The Adafruit breakout board has an onboard LDO regulator and level conversion components for both the SCLK and CS SPI bus signals. Compared to the Maxim board, this board is missing the ESD protection circuit. The pads for two optional shunt capacitors in the filter circuit are also missing. 
 It has screw-down terminals in place of a mini Type-K socket.  
 
-Regarding the resistor/diode network for performing level conversion for both SCLK and CS. I had concerns about the use of a 1N4148 instead of a Schottky Diode, this [Electronics StackExchange Q/A](https://electronics.stackexchange.com/questions/257131/is-it-possible-to-use-a-simple-diode-and-pullup-resistor-to-level-shift-down-in) supports my concerns. This also, will not work with the HSPI option on the ESP8266. The pull-down resistor on GPIO15 and the pull-up in the level converter create an undefined logic level. You will need to use another GPIO pin for ChipSelect.
+Regarding the resistor/diode network for performing level conversion for both SCLK and CS. I had concerns about the use of a 1N4148 instead of a Schottky Diode, this [Electronics StackExchange Q/A](https://electronics.stackexchange.com/questions/257131/is-it-possible-to-use-a-simple-diode-and-pullup-resistor-to-level-shift-down-in) supports my concerns. This also, will not work with the HSPI option on the ESP8266. The pull-down resistor on GPIO15 and the pull-up in the level converter create an undefined logic level. You will need to use another GPIO pin for ChipSelect. See Troubleshooting - [ESP8266 Will Not Boot](https://github.com/mhightower83/MAX31855K/wiki/Troubleshooting#esp8266-will-not-boot) for additional details.
 
 ## Unbranded breakout board
 
