@@ -15,8 +15,6 @@ Sparkfun [Thermocouple Breakout - MAX31855K](https://www.sparkfun.com/products/1
 Compared to the Maxim board, this board is missing the ESD protection circuit, and the mini thermocouple socket is an optional addition you solder on. The pads for two optional shunt capacitors in the filter circuit are also missing. From photo's this board looks like it is two layers. On the backside of the board is a ground plane. The top side has ground surrounding traces. It looks like the layout has excellent separation of the analog measurement side from the digital side. They did a good job of keeping the Analog traces away from the Digital. 
 
 The Sparkfun has a [10K pull-up on CS](https://cdn.sparkfun.com/datasheets/Sensors/Temp/SparkFun_Thermocouple_Breakout_v10.pdf). 
-For other Arduino boards, this may be fine; however, for the ESP8266 using HSPI, pin GPIO15 is the hardware SS (Subordinate Select). With the combined, pull-down resistor (required for booting - is present on all ESP8266 Development Boards) on GPIO15 and the 10K pull-up on the breakout board, the GPIO15 pin is at an undefined logic level at boot time. This will most likely result in a boot failure or unreliable booting. You will need to use another GPIO pin for ChipSelect. Or you could easily remove the resistor with a hot soldering iron. 
-
 See Troubleshooting - [ESP8266 Will Not Boot](https://github.com/mhightower83/MAX31855K/wiki/Troubleshooting#esp8266-will-not-boot) for details.
 
 ## Digilent Pmod TC1 (Revision A)
