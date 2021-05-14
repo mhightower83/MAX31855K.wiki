@@ -19,11 +19,14 @@ A fluctuating reading that only goes low. Infrequently swinging below the real v
 I got these for a while. I tried several MAX31855 boards, all would do this and there was no real short-circuit to the ground. The problem appears to be tied to one USB Power Adapter. I discovered that the problem would disappear when I connected the oscilloscope ground to the ESP8266 power gound. In the end, all it took to make the problem disappear with that adapter was a 100pF capacitor between the ESP8266 power ground and earth ground. I don't fully understand this. It seems that possibly some RF noise present from a USB Power source can fool the MAX31855 SCG detection method into thinking it has a short to ground.
 
 ## ESP8266 Will Not Boot
-Hardware SPI (HSPI) uses GPIO15 for Subordinate Select (SS), which is connected to Chip Select on the MAX31855K. GPIO15 has special requirements that must be meet at boot time for booting off the flash (vs. booting into program mode).
-GPIO15 **must be low** or the device may come up in program mode. Most ESP8266 Development boards have a ~10K pull-down resistor on this pin. In contrast, _some_ MAX31855 breakout boards have a pull-up resistor on board for Chip-Select.
+Some peripheral boards have a pull-up resistor on Chip-Select. For most Arduino boards this may be fine; however, on the ESP8266 when using HSPI, pin GPIO15 is the Hardware SS (Subordinate Select). When Chip-Select from the MAX31855K board is connected to GPIO15, the ESP8266, in most cases, will not boot.
+The GPIO15 pin has a special purpose at boot time. To boot off the flash (vs. booting into program mode).
+GPIO15 **must be held low** or the device may come up in program mode. Most ESP8266 Development boards have a ~10K pull-down resistor on this pin. 
 
 You will either need to select a different GPIO pin for SS and do a Soft Chip-Select or remove the Chip-Select pull-up resistor from the MAX31855K breakout board.
-
+<!--
+In contrast, _some_ MAX31855 breakout boards have a pull-up resistor on board for Chip-Select.
+-->
 ## Links to Other Issues
 [Grounded thermocouple vs “grounded” thermocouple](https://electronics.stackexchange.com/questions/101770/grounded-thermocouple-vs-grounded-thermocouple/101780#101780)
 
