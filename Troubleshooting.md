@@ -1,5 +1,4 @@
 # Troubleshooting
-[Reference for self-study on thermocouples](References#self-study-thermocouple-class) - good background information
 
 ## ESP8266 Will Not Boot
 Some MAX31855K peripheral boards have a pull-up resistor on SPI Chip-Select. For most Arduino boards this may be fine; however, on the ESP8266 when using HSPI, pin GPIO15 is the Hardware SS (Subordinate Select). When Chip-Select from these peripheral boards is connected to GPIO15, the ESP8266, in most cases, will not boot.
@@ -39,3 +38,5 @@ I got these for a while. I tried several MAX31855 boards, all would do this and 
 [Grounded thermocouple vs “grounded” thermocouple](https://electronics.stackexchange.com/questions/101770/grounded-thermocouple-vs-grounded-thermocouple/101780#101780)
 
 [Thermocouple noise causing spurious reading with Solid State Relay (SSR)](https://electronics.stackexchange.com/questions/360148/thermocouple-noise-causing-spurious-reading-with-ssr)
+
+[Reference for self-study on thermocouples](References#self-study-thermocouple-class) - good background information
