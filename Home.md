@@ -11,6 +11,8 @@ Both hardware and software SPI Bus implementations are supported.
 
 On the ESP8266 when using HSPI with hardware CS, be very careful with GPIO15 as ChipSelect. For this to work, you must **not** have a pull-up resistor on that pin! If you do, your device most likely will not boot. See Troubleshooting - [ESP8266 Will Not Boot](https://github.com/mhightower83/MAX31855K/wiki/Troubleshooting#esp8266-will-not-boot) for specifics.
 
+[Presision](https://github.com/mhightower83/MAX31855K/wiki/Precision)
+
 [Boards](https://github.com/mhightower83/MAX31855K/wiki/Boards)
 
 [Troubleshooting](Troubleshooting#troubleshooting)
