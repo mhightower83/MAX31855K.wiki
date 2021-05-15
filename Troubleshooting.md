@@ -13,7 +13,7 @@
 A fluctuating reading that only goes low. Infrequently swinging below the real value. Monitored over time it may even go near zero or negative. If you take the maximum value of a set of recent samples, you have a realistic value. This characterizes my observation for when I had problems with SPI Bus ringing.
   * I see a lot of ringing at each SCK and SS transition. And, each one is coupled into the other signals.
   * The Maxim reference design for the MAX3155 shows 150 Ohm Series Resistors on each SPI Bus pin. After adding these my erratic readings went away. So far the Maxim evaluation board is the only one that I have seen that has these. 
-  * The _Ringing_ was not the classic unterminated transmission line case, the SPI Bus wires were very short.
+  * The _Ringing_ was not the classic unterminated transmission line case. The SPI Bus wires were very short.
   * My thinking, adding the series resistors reduces the current spikes from SPI Bus signal switching into a capacitive load. There may be insufficient bypass-caps on the ESP8266 module.
 
 ## SCG, Short-Circuit to Ground Indicator
