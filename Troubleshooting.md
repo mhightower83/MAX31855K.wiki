@@ -14,7 +14,6 @@ A fluctuating reading that only goes low. Infrequently swinging below the real v
   * I see a lot of ringing at each SCK and SS transition. And, each one is coupled into the other signals.
   * The Maxim reference design for the MAX3155 shows [150 Ohm Series Resistors](https://datasheets.maximintegrated.com/en/ds/MAX31855PMB1.pdf#page=3) on each SPI Bus pin. After adding these my erratic readings went away. So far the Maxim evaluation board is the only one that I have seen that has these. 
   * I think the _Ringing_ is a case of a classic unterminated transmission line, even though the SPI Bus wires were very short. The GPIO pin Rise/Fall times are better than 3ns. I say better than 3ns because my 50 MHz oscilloscope cannot measure it accurately.
-  * ~My thinking, adding the series resistors reduces the current spikes from SPI Bus signal switching into a capacitive load. There may be insufficient bypass-caps on the ESP8266 module.~
   * I think it is worth noting that the [Espressif's Hardware Design Guideline, section 1.5. Slave SDIO/SPI](https://www.espressif.com/sites/default/files/documentation/esp8266_hardware_design_guidelines_en.pdf#page=17), shows the use of series resistors (R8, R10, R12, R13) on the SPI Bus signals. I think CS should be included in that set; they did not.
 
 ## Temperature Reading Moves in the Wrong Direction
