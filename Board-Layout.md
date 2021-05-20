@@ -1,4 +1,4 @@
-[High-Speed Layout Guidelines](https://www.ti.com/lit/an/scaa082a/scaa082a.pdf?ts=1621466795878)
+TI: [High-Speed Layout Guidelines](https://www.ti.com/lit/an/scaa082a/scaa082a.pdf?ts=1621466795878)
 
 From [Rerouter's post at EEBlog](https://www.eevblog.com/forum/projects/proper-pcb-placement-of-regulatorpower-supply-and-digital-and-analog-circuitry/msg460501/#msg460501)
 
