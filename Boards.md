@@ -9,7 +9,7 @@ Maxim [MAX31855PMB1 Peripheral Module](https://www.maximintegrated.com/en/produc
 This appears to be positioned as an evaluation board, peripheral module, and reference design. This appears to be the reference design used by other breakout boards. It goes for about $21. This is a good value when you consider it has the Type-K socket, ESD protection circuit, comprised of a duel [TVS diode](https://www.onsemi.com/pdf/datasheet/nup2105l-d.pdf), pads for additional noise suppression CAPs, 4 layer board, and series resistors on the SPI Bus signals. These appear to help with noise, ringing, on the SPI Bus.
 Since the temperature at the end of the thermocouple wire (cold-junction) needs to be measured, I see the PCB-mounted mini Type-K jack on the board as a plus because it can help thermally couple the Type-K plug temperature to the board and thus the IC measuring the cold-junction/ambient temperature.
 
-Usually, when I see a Manufactures's evaluation or break-out board, the price is not within reason for a hobbyist's budget. This one is competitively priced when you consider the additional features and quality. It appears to be positioned as a regular product, not just an evaluation board.
+Usually, when I see a Manufactures's evaluation or break-out board, the price is not within reason for a hobbyist's budget. This one is competitively priced when you consider the additional features and quality. It appears to be positioned as a regular product, not as an overpriced evaluation board.
 
 ## Sparkfun Thermocouple Breakout - MAX31855K
 Sparkfun [Thermocouple Breakout - MAX31855K](https://www.sparkfun.com/products/13266), [Schematic](https://cdn.sparkfun.com/datasheets/Sensors/Temp/SparkFun_Thermocouple_Breakout_v10.pdf)
