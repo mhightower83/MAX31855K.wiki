@@ -8,7 +8,7 @@ GPIO15 **must be held low** or the device may come up in program mode. Most ESP8
 Some possible corrections:
 * Select a different GPIO pin for SS and do a Soft Chip-Select
 * Or remove the Chip-Select pull-up resistor from the peripheral board
-* Or add an at boot isolation circuit to GPIO15. In [Espressif's Hardware Design Guideline, Figure 1-10b. ESP8266EX UART SWAP](https://www.espressif.com/sites/default/files/documentation/esp8266_hardware_design_guidelines_en.pdf#page=15) they provide an example circuit to deal with a similar issue that can occur with MCUs connected to GPIO15. The first paragraph after Figure 1-10b is relevant. Just replace text MCU_RXD with SS when reading. An addendum to their text: GPIO5 or GPIO4 has to be used to control Q1 because at reset weak pull-ups are applied to most of the other GPIO pins. In the undriven state, Q1 is biased to be turned off. Weak pull-ups would interfere with this.
+* Or add an at boot isolation circuit to GPIO15. In [Espressif's Hardware Design Guideline, Figure 1-10b. ESP8266EX UART SWAP](https://www.espressif.com/sites/default/files/documentation/esp8266_hardware_design_guidelines_en.pdf#page=15) they provide an example circuit to deal with a similar issue that can occur with MCUs connected to GPIO15. When reading the relevant first paragraph after Figure 1-10b, replace text MCU_RXD with SS. In addition to their text: GPIO5 or GPIO4 has to be used to control Q1 because at reset weak pull-ups are applied to most of the other GPIO pins. In the undriven state, Q1 is biased to be turned off. Weak pull-ups would interfere with this.
 <!--
 In contrast, _some_ MAX31855 breakout boards have a pull-up resistor on board for Chip-Select.
 -->
