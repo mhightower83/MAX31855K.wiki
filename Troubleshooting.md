@@ -1,19 +1,8 @@
 # Troubleshooting
 
 ## ESP8266 Will Not Boot
-This appears to be a common problem when connecting ready-to-go SPI modules to the ESP8266. Many SPI modules like the MAX31855K peripheral boards have a pull-up resistor on SPI Chip-Select. For most Arduino boards this may be fine; however, on the ESP8266 when using HSPI, pin GPIO15 is the Hardware SS (Subordinate Select). When Chip-Select from these peripheral boards is connected to GPIO15, the ESP8266, in most cases, will not boot.
-The GPIO15 pin serves a special purpose at boot time. To boot off the flash (vs. booting into program mode).
-GPIO15 **must be held low** or the device may come up in program mode. Most ESP8266 Development boards have a ~10K pull-down resistor on this pin. Combining the pull-down resistor with a pull-up resistor will results in an undefined logic level at boot time.
+A possible cause is a conflict with the GPIO15 required pull-down resistor, HSPI using GPIO15 for SS, and SPI modules having pull-up resistors on SPI Chip-Select. See [ESP8266 Will Not Boot](https://github.com/mhightower83/Arduino-ESP8266-misc/wiki/ESP8266-Will-Not-Boot) for more details and solutions.
 
-Some possible corrections:
-* Select a different GPIO pin for SS and do a Soft Chip-Select
-* Or remove the Chip-Select pull-up resistor from the peripheral board
-* Or add an at boot isolation circuit to GPIO15. In [Espressif's Hardware Design Guideline, Figure 1-10b. ESP8266EX UART SWAP](https://www.espressif.com/sites/default/files/documentation/esp8266_hardware_design_guidelines_en.pdf#page=15) they provide an example circuit to deal with a similar issue that can occur with MCUs connected to GPIO15. When reading the relevant first paragraph after Figure 1-10b, replace text MCU_RXD with SS. In addition to their text: GPIO5 or GPIO4 has to be used to control Q1 because at reset weak pull-ups are applied to most of the other GPIO pins. In the undriven state, Q1 is biased to be turned off. Weak pull-ups would interfere with this.
-* ~Or lastly, I don't like this solution; however, I mention it because I have seen it mentioned elsewhere and I have noticed Adafruit ESP8266 modules just happen to use this value. Decrease the pull-down resistor between GPIO15 and GND to 4.7K&Omega;. I think success with this option is dependent on the size of the pull-up resistor you are trying to counter, the amount of noise level on your board, and where the ESP8266 logic threshold is sitting. Did I mention I do not like this option?~
-
-<!--
-In contrast, _some_ MAX31855 breakout boards have a pull-up resistor on board for Chip-Select.
--->
 ## Erratic Readings
 A fluctuating reading that only goes low. Infrequently swinging below the real value. Monitored over time it may even go near zero or negative. If you take the maximum value of a set of recent samples, you have a realistic value. This characterizes my observation for when I had problems with SPI Bus ringing.
   * I see a lot of ringing at each SCK and SS transition. And, each one is coupled into the other signals.
