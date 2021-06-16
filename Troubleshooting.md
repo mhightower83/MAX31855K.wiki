@@ -9,6 +9,8 @@ Some possible corrections:
 * Select a different GPIO pin for SS and do a Soft Chip-Select
 * Or remove the Chip-Select pull-up resistor from the peripheral board
 * Or add an at boot isolation circuit to GPIO15. In [Espressif's Hardware Design Guideline, Figure 1-10b. ESP8266EX UART SWAP](https://www.espressif.com/sites/default/files/documentation/esp8266_hardware_design_guidelines_en.pdf#page=15) they provide an example circuit to deal with a similar issue that can occur with MCUs connected to GPIO15. When reading the relevant first paragraph after Figure 1-10b, replace text MCU_RXD with SS. In addition to their text: GPIO5 or GPIO4 has to be used to control Q1 because at reset weak pull-ups are applied to most of the other GPIO pins. In the undriven state, Q1 is biased to be turned off. Weak pull-ups would interfere with this.
+* ~Or lastly, I don't like this solution; however, I mention it because I have seen it mentioned elsewhere and I have noticed Adafruit ESP8266 modules just happen to use this value. Decrease the pull-down resistor between GPIO15 and GND to 4.7K&Omega;. I think success with this option is dependent on the size of the pull-up resistor you are trying to counter, the amount of noise level on your board, and where the ESP8266 logic threshold is sitting. Did I mention I do not like this option?~
+
 <!--
 In contrast, _some_ MAX31855 breakout boards have a pull-up resistor on board for Chip-Select.
 -->
